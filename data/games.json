@@ -1,0 +1,13 @@
+[
+  {
+    "id": "yugioh-dm1",
+    "titleJa": "遊☆戯☆王デュエルモンスターズ",
+    "titleKo": "유희왕 듀얼몬스터즈 DM1",
+    "platform": "GAME BOY",
+    "releaseYear": 1998,
+    "collectionType": "cards",
+    "total": 365,
+    "dataPath": "data/dm1/cards.json",
+    "enabled": true
+  }
+]

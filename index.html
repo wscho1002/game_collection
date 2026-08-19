@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#111318" />
+  <title>Game Collection Archive</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <button id="homeBtn" class="brand" type="button" aria-label="홈으로">
+      <span class="brand-mark">COLLECT</span>
+      <span>GAME ARCHIVE</span>
+    </button>
+    <div class="top-actions">
+      <button id="themeBtn" class="icon-btn" type="button" title="테마 전환">◐</button>
+    </div>
+  </header>
+
+  <main id="app" class="app-shell"></main>
+
+  <dialog id="detailDialog" class="detail-dialog">
+    <button id="dialogClose" class="dialog-close" aria-label="닫기">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+
+  <input id="importFile" type="file" accept="application/json,.json" hidden />
+
+  <script src="assets/data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
