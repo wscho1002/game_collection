@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dbVersion": "0.2",
+  "dbVersion": "0.3",
   "generatedFor": "collection-checklist-webapp",
   "game": {
     "id": "yugioh-dm1",

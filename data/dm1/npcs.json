@@ -1,0 +1,7227 @@
+{
+  "gameId": "yugioh-dm1",
+  "npcs": [
+    {
+      "id": "npc-1-1",
+      "nameKo": "무토 유우기",
+      "nameJa": "武藤遊戯",
+      "stage": 1,
+      "order": 1,
+      "maxTrackedWins": 100,
+      "rewardCards": [
+        {
+          "wins": 10,
+          "cardId": 314,
+          "number": "314",
+          "nameJa": "一角獣のホーン",
+          "nameKo": "일각수의 뿔",
+          "labelKo": "무토 유우기에게 누적 10승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 20,
+          "cardId": 350,
+          "number": "350",
+          "nameJa": "闇をかき消す光",
+          "nameKo": "어둠을 지우는 빛",
+          "labelKo": "무토 유우기에게 누적 20승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 30,
+          "cardId": 199,
+          "number": "199",
+          "nameJa": "ペンギン・ナイト",
+          "nameKo": "펭귄 나이트",
+          "labelKo": "무토 유우기에게 누적 30승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 40,
+          "cardId": 161,
+          "number": "161",
+          "nameJa": "マグネッツ２号",
+          "nameKo": "마그넷 2호",
+          "labelKo": "무토 유우기에게 누적 40승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 50,
+          "cardId": 114,
+          "number": "114",
+          "nameJa": "ホワイト・シーフ",
+          "nameKo": "화이트 시프",
+          "labelKo": "무토 유우기에게 누적 50승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 60,
+          "cardId": 270,
+          "number": "270",
+          "nameJa": "ウェザ",
+          "nameKo": "웨자",
+          "labelKo": "무토 유우기에게 누적 60승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 70,
+          "cardId": 118,
+          "number": "118",
+          "nameJa": "物陰の協力者",
+          "nameKo": "그늘의 협력자",
+          "labelKo": "무토 유우기에게 누적 70승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 80,
+          "cardId": 276,
+          "number": "276",
+          "nameJa": "北風と太陽",
+          "nameKo": "북풍과 태양",
+          "labelKo": "무토 유우기에게 누적 80승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 90,
+          "cardId": 39,
+          "number": "039",
+          "nameJa": "カース・オブ・ドラゴン",
+          "nameKo": "커스 오브 드래곤",
+          "labelKo": "무토 유우기에게 누적 90승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 100,
+          "cardId": 38,
+          "number": "038",
+          "nameJa": "暗黒騎士ガイア",
+          "nameKo": "암흑기사 가이아",
+          "labelKo": "무토 유우기에게 누적 100승하면 확정 보상으로 획득"
+        }
+      ],
+      "randomDropCards": [
+        {
+          "cardId": 2,
+          "number": "002",
+          "nameJa": "ホーリー・エルフ",
+          "nameKo": "홀리 엘프",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 8,
+          "number": "008",
+          "nameJa": "きのこマン",
+          "nameKo": "버섯맨",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 9,
+          "number": "009",
+          "nameJa": "ヘルバウンド",
+          "nameKo": "헬바운드",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 16,
+          "number": "016",
+          "nameJa": "時の魔術師",
+          "nameKo": "시간의 마술사",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 24,
+          "number": "024",
+          "nameJa": "ワイト",
+          "nameKo": "와이트",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 58,
+          "number": "058",
+          "nameJa": "クリボー",
+          "nameKo": "크리보",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 114,
+          "number": "114",
+          "nameJa": "ホワイト・シーフ",
+          "nameKo": "화이트 시프",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 118,
+          "number": "118",
+          "nameJa": "物陰の協力者",
+          "nameKo": "그늘의 협력자",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 122,
+          "number": "122",
+          "nameJa": "ヤマタノ竜絵巻",
+          "nameKo": "야마타노 용 두루마리",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 129,
+          "number": "129",
+          "nameJa": "眠り子",
+          "nameKo": "잠든 아이",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 130,
+          "number": "130",
+          "nameJa": "ウェザー・コントロール",
+          "nameKo": "웨더 컨트롤",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 147,
+          "number": "147",
+          "nameJa": "モンスター・エッグ",
+          "nameKo": "몬스터 에그",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 157,
+          "number": "157",
+          "nameJa": "火炎草",
+          "nameKo": "화염초",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 161,
+          "number": "161",
+          "nameJa": "マグネッツ２号",
+          "nameKo": "마그넷 2호",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 183,
+          "number": "183",
+          "nameJa": "ホーリー・パワー",
+          "nameKo": "홀리 파워",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 184,
+          "number": "184",
+          "nameJa": "ジャグラー",
+          "nameKo": "저글러",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 189,
+          "number": "189",
+          "nameJa": "フュージョニスト",
+          "nameKo": "퓨저니스트",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 192,
+          "number": "192",
+          "nameJa": "キーメイス",
+          "nameKo": "키 메이스",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 198,
+          "number": "198",
+          "nameJa": "ハッピー・ラヴァー",
+          "nameKo": "해피 러버",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 199,
+          "number": "199",
+          "nameJa": "ペンギン・ナイト",
+          "nameKo": "펭귄 나이트",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 200,
+          "number": "200",
+          "nameJa": "プチリュウ",
+          "nameKo": "쁘띠 드래곤",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 202,
+          "number": "202",
+          "nameJa": "デーモン・ビーバー",
+          "nameKo": "데몬 비버",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 207,
+          "number": "207",
+          "nameJa": "スピック",
+          "nameKo": "스픽",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 208,
+          "number": "208",
+          "nameJa": "プチテンシ",
+          "nameKo": "쁘띠 천사",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 211,
+          "number": "211",
+          "nameJa": "サンダー・キッズ",
+          "nameKo": "썬더 키즈",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 237,
+          "number": "237",
+          "nameJa": "はにわ",
+          "nameKo": "하니와",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 243,
+          "number": "243",
+          "nameJa": "ウォーター・エレメント",
+          "nameKo": "워터 엘리먼트",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 253,
+          "number": "253",
+          "nameJa": "エンジェル・魔女",
+          "nameKo": "엔젤 위치",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 254,
+          "number": "254",
+          "nameJa": "未熟な悪魔",
+          "nameKo": "미숙한 악마",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 260,
+          "number": "260",
+          "nameJa": "月の女神 エルザェム",
+          "nameKo": "달의 여신 엘자임",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 262,
+          "number": "262",
+          "nameJa": "アイルの小人剣士",
+          "nameKo": "아일의 소인검사",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 264,
+          "number": "264",
+          "nameJa": "ウィング・エッグ・エルフ",
+          "nameKo": "윙 에그 엘프",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 270,
+          "number": "270",
+          "nameJa": "ウェザ",
+          "nameKo": "웨자",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 276,
+          "number": "276",
+          "nameJa": "北風と太陽",
+          "nameKo": "북풍과 태양",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 280,
+          "number": "280",
+          "nameJa": "王座の守護者",
+          "nameKo": "왕좌의 수호자",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 282,
+          "number": "282",
+          "nameJa": "スリーピィ",
+          "nameKo": "슬리피",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 289,
+          "number": "289",
+          "nameJa": "チェンジ・スライム",
+          "nameKo": "체인지 슬라임",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 296,
+          "number": "296",
+          "nameJa": "一眼の盾竜",
+          "nameKo": "외눈의 방패용",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 301,
+          "number": "301",
+          "nameJa": "伝説の剣",
+          "nameKo": "전설의 검",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 314,
+          "number": "314",
+          "nameJa": "一角獣のホーン",
+          "nameKo": "일각수의 뿔",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 333,
+          "number": "333",
+          "nameJa": "草原",
+          "nameKo": "초원",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 335,
+          "number": "335",
+          "nameJa": "闇",
+          "nameKo": "어둠",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 336,
+          "number": "336",
+          "nameJa": "ブラック・ホール",
+          "nameKo": "블랙 홀",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 338,
+          "number": "338",
+          "nameJa": "モウヤンのカレー",
+          "nameKo": "모얀의 카레",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 343,
+          "number": "343",
+          "nameJa": "火の粉",
+          "nameKo": "불티",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 350,
+          "number": "350",
+          "nameJa": "闇をかき消す光",
+          "nameKo": "어둠을 지우는 빛",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "무토 유우기에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        }
+      ],
+      "obtainableCardIds": [
+        2,
+        8,
+        9,
+        16,
+        24,
+        38,
+        39,
+        58,
+        114,
+        118,
+        122,
+        129,
+        130,
+        147,
+        157,
+        161,
+        183,
+        184,
+        189,
+        192,
+        198,
+        199,
+        200,
+        202,
+        207,
+        208,
+        211,
+        237,
+        243,
+        253,
+        254,
+        260,
+        262,
+        264,
+        270,
+        276,
+        280,
+        282,
+        289,
+        296,
+        301,
+        314,
+        333,
+        335,
+        336,
+        338,
+        343,
+        350
+      ],
+      "totalObtainable": 48
+    },
+    {
+      "id": "npc-1-2",
+      "nameKo": "혼다 히로토",
+      "nameJa": "本田ヒロト",
+      "stage": 1,
+      "order": 2,
+      "maxTrackedWins": 100,
+      "rewardCards": [
+        {
+          "wins": 10,
+          "cardId": 310,
+          "number": "310",
+          "nameJa": "魔菌",
+          "nameKo": "마균",
+          "labelKo": "혼다 히로토에게 누적 10승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 20,
+          "cardId": 312,
+          "number": "312",
+          "nameJa": "銀の弓矢",
+          "nameKo": "은 화살",
+          "labelKo": "혼다 히로토에게 누적 20승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 30,
+          "cardId": 238,
+          "number": "238",
+          "nameJa": "ヤシの木",
+          "nameKo": "야자나무",
+          "labelKo": "혼다 히로토에게 누적 30승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 40,
+          "cardId": 300,
+          "number": "300",
+          "nameJa": "ドレイク",
+          "nameKo": "드레이크",
+          "labelKo": "혼다 히로토에게 누적 40승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 50,
+          "cardId": 155,
+          "number": "155",
+          "nameJa": "ラーバス",
+          "nameKo": "라바스",
+          "labelKo": "혼다 히로토에게 누적 50승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 60,
+          "cardId": 180,
+          "number": "180",
+          "nameJa": "アルラウネ",
+          "nameKo": "알라우네",
+          "labelKo": "혼다 히로토에게 누적 60승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 70,
+          "cardId": 257,
+          "number": "257",
+          "nameJa": "ストーン・アルマジラー",
+          "nameKo": "스톤 아르마딜러",
+          "labelKo": "혼다 히로토에게 누적 70승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 80,
+          "cardId": 174,
+          "number": "174",
+          "nameJa": "ハリケル",
+          "nameKo": "허리켈",
+          "labelKo": "혼다 히로토에게 누적 80승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 90,
+          "cardId": 252,
+          "number": "252",
+          "nameJa": "キャッツ・フェアリー",
+          "nameKo": "캣츠 페어리",
+          "labelKo": "혼다 히로토에게 누적 90승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 100,
+          "cardId": 18,
+          "number": "018",
+          "nameJa": "封印されし者の左足",
+          "nameKo": "봉인된 자의 왼쪽 다리",
+          "labelKo": "혼다 히로토에게 누적 100승하면 확정 보상으로 획득"
+        }
+      ],
+      "randomDropCards": [
+        {
+          "cardId": 8,
+          "number": "008",
+          "nameJa": "きのこマン",
+          "nameKo": "버섯맨",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 9,
+          "number": "009",
+          "nameJa": "ヘルバウンド",
+          "nameKo": "헬바운드",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 24,
+          "number": "024",
+          "nameJa": "ワイト",
+          "nameKo": "와이트",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 58,
+          "number": "058",
+          "nameJa": "クリボー",
+          "nameKo": "크리보",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 75,
+          "number": "075",
+          "nameJa": "人喰い植物",
+          "nameKo": "식인 식물",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 107,
+          "number": "107",
+          "nameJa": "シャドウ・ファイター",
+          "nameKo": "섀도 파이터",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 121,
+          "number": "121",
+          "nameJa": "眠れる獅子",
+          "nameKo": "잠자는 사자",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 123,
+          "number": "123",
+          "nameJa": "ダーク・プラント",
+          "nameKo": "다크 플랜트",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 144,
+          "number": "144",
+          "nameJa": "風の番人 ジン",
+          "nameKo": "바람의 파수꾼 진",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 155,
+          "number": "155",
+          "nameJa": "ラーバス",
+          "nameKo": "라바스",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 157,
+          "number": "157",
+          "nameJa": "火炎草",
+          "nameKo": "화염초",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 158,
+          "number": "158",
+          "nameJa": "マンイーター",
+          "nameKo": "맨이터",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 159,
+          "number": "159",
+          "nameJa": "ディッグ・ビーク",
+          "nameKo": "디그 비크",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 174,
+          "number": "174",
+          "nameJa": "ハリケル",
+          "nameKo": "허리켈",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 180,
+          "number": "180",
+          "nameJa": "アルラウネ",
+          "nameKo": "알라우네",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 189,
+          "number": "189",
+          "nameJa": "フュージョニスト",
+          "nameKo": "퓨저니스트",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 238,
+          "number": "238",
+          "nameJa": "ヤシの木",
+          "nameKo": "야자나무",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 252,
+          "number": "252",
+          "nameJa": "キャッツ・フェアリー",
+          "nameKo": "캣츠 페어리",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 255,
+          "number": "255",
+          "nameJa": "プリヴェント・ラット",
+          "nameKo": "프리벤트 래트",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 257,
+          "number": "257",
+          "nameJa": "ストーン・アルマジラー",
+          "nameKo": "스톤 아르마딜러",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 273,
+          "number": "273",
+          "nameJa": "悟りの老樹",
+          "nameKo": "깨달음의 고목",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 274,
+          "number": "274",
+          "nameJa": "緑樹の霊王",
+          "nameKo": "녹수의 영왕",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 300,
+          "number": "300",
+          "nameJa": "ドレイク",
+          "nameKo": "드레이크",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 310,
+          "number": "310",
+          "nameJa": "魔菌",
+          "nameKo": "마균",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 312,
+          "number": "312",
+          "nameJa": "銀の弓矢",
+          "nameKo": "은 화살",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 330,
+          "number": "330",
+          "nameJa": "森",
+          "nameKo": "숲",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 336,
+          "number": "336",
+          "nameJa": "ブラック・ホール",
+          "nameKo": "블랙 홀",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 338,
+          "number": "338",
+          "nameJa": "モウヤンのカレー",
+          "nameKo": "모얀의 카레",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 343,
+          "number": "343",
+          "nameJa": "火の粉",
+          "nameKo": "불티",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "혼다 히로토에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        }
+      ],
+      "obtainableCardIds": [
+        8,
+        9,
+        18,
+        24,
+        58,
+        75,
+        107,
+        121,
+        123,
+        144,
+        155,
+        157,
+        158,
+        159,
+        174,
+        180,
+        189,
+        238,
+        252,
+        255,
+        257,
+        273,
+        274,
+        300,
+        310,
+        312,
+        330,
+        336,
+        338,
+        343
+      ],
+      "totalObtainable": 30
+    },
+    {
+      "id": "npc-1-3",
+      "nameKo": "죠노우치 카츠야",
+      "nameJa": "城之内克也",
+      "stage": 1,
+      "order": 3,
+      "maxTrackedWins": 100,
+      "rewardCards": [
+        {
+          "wins": 10,
+          "cardId": 333,
+          "number": "333",
+          "nameJa": "草原",
+          "nameKo": "초원",
+          "labelKo": "죠노우치 카츠야에게 누적 10승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 20,
+          "cardId": 301,
+          "number": "301",
+          "nameJa": "伝説の剣",
+          "nameKo": "전설의 검",
+          "labelKo": "죠노우치 카츠야에게 누적 20승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 30,
+          "cardId": 64,
+          "number": "064",
+          "nameJa": "タイガー・アックス",
+          "nameKo": "타이거 액스",
+          "labelKo": "죠노우치 카츠야에게 누적 30승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 40,
+          "cardId": 43,
+          "number": "043",
+          "nameJa": "カルボナーラ戦士",
+          "nameKo": "카르보나라 전사",
+          "labelKo": "죠노우치 카츠야에게 누적 40승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 50,
+          "cardId": 78,
+          "number": "078",
+          "nameJa": "アックス・レイダー",
+          "nameKo": "액스 레이더",
+          "labelKo": "죠노우치 카츠야에게 누적 50승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 60,
+          "cardId": 14,
+          "number": "014",
+          "nameJa": "牛魔人",
+          "nameKo": "우마인",
+          "labelKo": "죠노우치 카츠야에게 누적 60승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 70,
+          "cardId": 12,
+          "number": "012",
+          "nameJa": "バーバリアン２号",
+          "nameKo": "바바리안 2호",
+          "labelKo": "죠노우치 카츠야에게 누적 70승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 80,
+          "cardId": 68,
+          "number": "068",
+          "nameJa": "ガルーザス",
+          "nameKo": "가루자스",
+          "labelKo": "죠노우치 카츠야에게 누적 80승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 90,
+          "cardId": 16,
+          "number": "016",
+          "nameJa": "時の魔術師",
+          "nameKo": "시간의 마술사",
+          "labelKo": "죠노우치 카츠야에게 누적 90승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 100,
+          "cardId": 82,
+          "number": "082",
+          "nameJa": "真紅眼の黒竜",
+          "nameKo": "붉은 눈의 흑룡",
+          "labelKo": "죠노우치 카츠야에게 누적 100승하면 확정 보상으로 획득"
+        }
+      ],
+      "randomDropCards": [
+        {
+          "cardId": 9,
+          "number": "009",
+          "nameJa": "ヘルバウンド",
+          "nameKo": "헬바운드",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 12,
+          "number": "012",
+          "nameJa": "バーバリアン２号",
+          "nameKo": "바바리안 2호",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 14,
+          "number": "014",
+          "nameJa": "牛魔人",
+          "nameKo": "우마인",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 16,
+          "number": "016",
+          "nameJa": "時の魔術師",
+          "nameKo": "시간의 마술사",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 24,
+          "number": "024",
+          "nameJa": "ワイト",
+          "nameKo": "와이트",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 28,
+          "number": "028",
+          "nameJa": "岩窟魔人オーガ・ロック",
+          "nameKo": "암굴마인 오거 록",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 29,
+          "number": "029",
+          "nameJa": "マウンテン・ウォーリアー",
+          "nameKo": "마운틴 워리어",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 43,
+          "number": "043",
+          "nameJa": "カルボナーラ戦士",
+          "nameKo": "카르보나라 전사",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 51,
+          "number": "051",
+          "nameJa": "鎧蜥蜴",
+          "nameKo": "갑옷도마뱀",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 58,
+          "number": "058",
+          "nameJa": "クリボー",
+          "nameKo": "크리보",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 61,
+          "number": "061",
+          "nameJa": "オオカミ",
+          "nameKo": "늑대",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 64,
+          "number": "064",
+          "nameJa": "タイガー・アックス",
+          "nameKo": "타이거 액스",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 68,
+          "number": "068",
+          "nameJa": "ガルーザス",
+          "nameKo": "가루자스",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 78,
+          "number": "078",
+          "nameJa": "アックス・レイダー",
+          "nameKo": "액스 레이더",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 100,
+          "number": "100",
+          "nameJa": "格闘戦士アルティメーター",
+          "nameKo": "격투전사 얼티메이터",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 110,
+          "number": "110",
+          "nameJa": "東方の英雄",
+          "nameKo": "동방의 영웅",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 118,
+          "number": "118",
+          "nameJa": "物陰の協力者",
+          "nameKo": "그늘의 협력자",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 120,
+          "number": "120",
+          "nameJa": "ドリーム・ピエロ",
+          "nameKo": "드림 피에로",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 133,
+          "number": "133",
+          "nameJa": "炎の騎士 キラー",
+          "nameKo": "화염의 기사 킬러",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 138,
+          "number": "138",
+          "nameJa": "竜魂の石像",
+          "nameKo": "용혼의 석상",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 145,
+          "number": "145",
+          "nameJa": "魅惑の怪盗",
+          "nameKo": "매혹의 괴도",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 156,
+          "number": "156",
+          "nameJa": "ハードアーマー",
+          "nameKo": "하드 아머",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 160,
+          "number": "160",
+          "nameJa": "マグネッツ１号",
+          "nameKo": "마그넷 1호",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 166,
+          "number": "166",
+          "nameJa": "謎の傀儡師",
+          "nameKo": "수수께끼의 꼭두각시술사",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 172,
+          "number": "172",
+          "nameJa": "アーメイル",
+          "nameKo": "아메일",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 182,
+          "number": "182",
+          "nameJa": "仮面道化",
+          "nameKo": "가면 광대",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 185,
+          "number": "185",
+          "nameJa": "コピックス",
+          "nameKo": "코픽스",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 196,
+          "number": "196",
+          "nameJa": "アンモ・ナイト",
+          "nameKo": "암모 나이트",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 234,
+          "number": "234",
+          "nameJa": "斬首の美女",
+          "nameKo": "참수의 미녀",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 244,
+          "number": "244",
+          "nameJa": "マグマン",
+          "nameKo": "마그만",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 266,
+          "number": "266",
+          "nameJa": "剣の女王",
+          "nameKo": "검의 여왕",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 290,
+          "number": "290",
+          "nameJa": "月の使者",
+          "nameKo": "달의 사자",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 293,
+          "number": "293",
+          "nameJa": "伝説の剣豪 MASAKI",
+          "nameKo": "전설의 검호 MASAKI",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 299,
+          "number": "299",
+          "nameJa": "音女",
+          "nameKo": "음녀",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 301,
+          "number": "301",
+          "nameJa": "伝説の剣",
+          "nameKo": "전설의 검",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 332,
+          "number": "332",
+          "nameJa": "山",
+          "nameKo": "산",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 333,
+          "number": "333",
+          "nameJa": "草原",
+          "nameKo": "초원",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 336,
+          "number": "336",
+          "nameJa": "ブラック・ホール",
+          "nameKo": "블랙 홀",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 338,
+          "number": "338",
+          "nameJa": "モウヤンのカレー",
+          "nameKo": "모얀의 카레",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 343,
+          "number": "343",
+          "nameJa": "火の粉",
+          "nameKo": "불티",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "죠노우치 카츠야에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        }
+      ],
+      "obtainableCardIds": [
+        9,
+        12,
+        14,
+        16,
+        24,
+        28,
+        29,
+        43,
+        51,
+        58,
+        61,
+        64,
+        68,
+        78,
+        82,
+        100,
+        110,
+        118,
+        120,
+        133,
+        138,
+        145,
+        156,
+        160,
+        166,
+        172,
+        182,
+        185,
+        196,
+        234,
+        244,
+        266,
+        290,
+        293,
+        299,
+        301,
+        332,
+        333,
+        336,
+        338,
+        343
+      ],
+      "totalObtainable": 41
+    },
+    {
+      "id": "npc-1-4",
+      "nameKo": "바쿠라 료",
+      "nameJa": "獏良了",
+      "stage": 1,
+      "order": 4,
+      "maxTrackedWins": 100,
+      "rewardCards": [
+        {
+          "wins": 10,
+          "cardId": 335,
+          "number": "335",
+          "nameJa": "闇",
+          "nameKo": "어둠",
+          "labelKo": "바쿠라 료에게 누적 10승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 20,
+          "cardId": 236,
+          "number": "236",
+          "nameJa": "冥界の番人",
+          "nameKo": "명계의 파수꾼",
+          "labelKo": "바쿠라 료에게 누적 20승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 30,
+          "cardId": 338,
+          "number": "338",
+          "nameJa": "モウヤンのカレー",
+          "nameKo": "모얀의 카레",
+          "labelKo": "바쿠라 료에게 누적 30승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 40,
+          "cardId": 294,
+          "number": "294",
+          "nameJa": "魔装騎士 ドラゴネス",
+          "nameKo": "마장기사 드라고네스",
+          "labelKo": "바쿠라 료에게 누적 40승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 50,
+          "cardId": 339,
+          "number": "339",
+          "nameJa": "レッド・ポーション",
+          "nameKo": "레드 포션",
+          "labelKo": "바쿠라 료에게 누적 50승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 60,
+          "cardId": 256,
+          "number": "256",
+          "nameJa": "異次元の戦士",
+          "nameKo": "이차원의 전사",
+          "labelKo": "바쿠라 료에게 누적 60승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 70,
+          "cardId": 340,
+          "number": "340",
+          "nameJa": "ゴブリンの秘薬",
+          "nameKo": "고블린의 비약",
+          "labelKo": "바쿠라 료에게 누적 70승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 80,
+          "cardId": 225,
+          "number": "225",
+          "nameJa": "呪われし魔剣",
+          "nameKo": "저주받은 마검",
+          "labelKo": "바쿠라 료에게 누적 80승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 90,
+          "cardId": 341,
+          "number": "341",
+          "nameJa": "天使の生き血",
+          "nameKo": "천사의 생혈",
+          "labelKo": "바쿠라 료에게 누적 90승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 100,
+          "cardId": 342,
+          "number": "342",
+          "nameJa": "治療の神 ディアン・ケト",
+          "nameKo": "치료의 신 다이안 켓",
+          "labelKo": "바쿠라 료에게 누적 100승하면 확정 보상으로 획득"
+        }
+      ],
+      "randomDropCards": [
+        {
+          "cardId": 9,
+          "number": "009",
+          "nameJa": "ヘルバウンド",
+          "nameKo": "헬바운드",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 24,
+          "number": "024",
+          "nameJa": "ワイト",
+          "nameKo": "와이트",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 58,
+          "number": "058",
+          "nameJa": "クリボー",
+          "nameKo": "크리보",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 101,
+          "number": "101",
+          "nameJa": "邪炎の翼",
+          "nameKo": "사염의 날개",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 102,
+          "number": "102",
+          "nameJa": "闇の仮面",
+          "nameKo": "어둠의 가면",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 104,
+          "number": "104",
+          "nameJa": "黒魔族のカーテン",
+          "nameKo": "흑마족의 커튼",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 113,
+          "number": "113",
+          "nameJa": "ダーク・グレイ",
+          "nameKo": "다크 그레이",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 123,
+          "number": "123",
+          "nameJa": "ダーク・プラント",
+          "nameKo": "다크 플랜트",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 135,
+          "number": "135",
+          "nameJa": "死者の腕",
+          "nameKo": "죽은 자의 팔",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 137,
+          "number": "137",
+          "nameJa": "なぞの手",
+          "nameKo": "수수께끼의 손",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 143,
+          "number": "143",
+          "nameJa": "時の魔人 ネクロランサ",
+          "nameKo": "시간의 마인 네크로랜서",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 144,
+          "number": "144",
+          "nameJa": "風の番人 ジン",
+          "nameKo": "바람의 파수꾼 진",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 145,
+          "number": "145",
+          "nameJa": "魅惑の怪盗",
+          "nameKo": "매혹의 괴도",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 148,
+          "number": "148",
+          "nameJa": "闇を司る影",
+          "nameKo": "어둠을 다스리는 그림자",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 154,
+          "number": "154",
+          "nameJa": "ファイヤー・デビル",
+          "nameKo": "파이어 데빌",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 167,
+          "number": "167",
+          "nameJa": "太古の壺",
+          "nameKo": "태고의 항아리",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 173,
+          "number": "173",
+          "nameJa": "ダーク・プリズナー",
+          "nameKo": "다크 프리즈너",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 174,
+          "number": "174",
+          "nameJa": "ハリケル",
+          "nameKo": "허리켈",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 176,
+          "number": "176",
+          "nameJa": "ファイヤー・アイ",
+          "nameKo": "파이어 아이",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 179,
+          "number": "179",
+          "nameJa": "サターナ",
+          "nameKo": "사타나",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 182,
+          "number": "182",
+          "nameJa": "仮面道化",
+          "nameKo": "가면 광대",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 183,
+          "number": "183",
+          "nameJa": "ホーリー・パワー",
+          "nameKo": "홀리 파워",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 184,
+          "number": "184",
+          "nameJa": "ジャグラー",
+          "nameKo": "저글러",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 191,
+          "number": "191",
+          "nameJa": "ララ・ライウーン",
+          "nameKo": "라라 라이운",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 195,
+          "number": "195",
+          "nameJa": "ドローン",
+          "nameKo": "드론",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 197,
+          "number": "197",
+          "nameJa": "ゾンビランプ",
+          "nameKo": "좀비 램프",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 203,
+          "number": "203",
+          "nameJa": "ゴースト",
+          "nameKo": "고스트",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 210,
+          "number": "210",
+          "nameJa": "スティング",
+          "nameKo": "스팅",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 212,
+          "number": "212",
+          "nameJa": "バビロン",
+          "nameKo": "바빌론",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 214,
+          "number": "214",
+          "nameJa": "シエンの影武者",
+          "nameKo": "시엔의 그림자 무사",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 224,
+          "number": "224",
+          "nameJa": "トラップ・マスター",
+          "nameKo": "트랩 마스터",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 226,
+          "number": "226",
+          "nameJa": "デス・ストーカー",
+          "nameKo": "데스 스토커",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 229,
+          "number": "229",
+          "nameJa": "命の砂時計",
+          "nameKo": "생명의 모래시계",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 236,
+          "number": "236",
+          "nameJa": "冥界の番人",
+          "nameKo": "명계의 파수꾼",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 239,
+          "number": "239",
+          "nameJa": "ヴィシュワ・ランディー",
+          "nameKo": "비슈와 랜디",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 242,
+          "number": "242",
+          "nameJa": "運命のろうそく",
+          "nameKo": "운명의 촛불",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 254,
+          "number": "254",
+          "nameJa": "未熟な悪魔",
+          "nameKo": "미숙한 악마",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 256,
+          "number": "256",
+          "nameJa": "異次元の戦士",
+          "nameKo": "이차원의 전사",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 267,
+          "number": "267",
+          "nameJa": "悪の無名戦士",
+          "nameKo": "악의 무명전사",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 268,
+          "number": "268",
+          "nameJa": "闇にしたがう者",
+          "nameKo": "어둠을 따르는 자",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 285,
+          "number": "285",
+          "nameJa": "デビル・スネーク",
+          "nameKo": "데빌 스네이크",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 302,
+          "number": "302",
+          "nameJa": "闇の破神剣",
+          "nameKo": "어둠의 파신검",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 335,
+          "number": "335",
+          "nameJa": "闇",
+          "nameKo": "어둠",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 336,
+          "number": "336",
+          "nameJa": "ブラック・ホール",
+          "nameKo": "블랙 홀",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 338,
+          "number": "338",
+          "nameJa": "モウヤンのカレー",
+          "nameKo": "모얀의 카레",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 339,
+          "number": "339",
+          "nameJa": "レッド・ポーション",
+          "nameKo": "레드 포션",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 340,
+          "number": "340",
+          "nameJa": "ゴブリンの秘薬",
+          "nameKo": "고블린의 비약",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 343,
+          "number": "343",
+          "nameJa": "火の粉",
+          "nameKo": "불티",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "바쿠라 료에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        }
+      ],
+      "obtainableCardIds": [
+        9,
+        24,
+        58,
+        101,
+        102,
+        104,
+        113,
+        123,
+        135,
+        137,
+        143,
+        144,
+        145,
+        148,
+        154,
+        167,
+        173,
+        174,
+        176,
+        179,
+        182,
+        183,
+        184,
+        191,
+        195,
+        197,
+        203,
+        210,
+        212,
+        214,
+        224,
+        225,
+        226,
+        229,
+        236,
+        239,
+        242,
+        254,
+        256,
+        267,
+        268,
+        285,
+        294,
+        302,
+        335,
+        336,
+        338,
+        339,
+        340,
+        341,
+        342,
+        343
+      ],
+      "totalObtainable": 52
+    },
+    {
+      "id": "npc-2-1",
+      "nameKo": "인섹터 하가",
+      "nameJa": "インセクター羽蛾",
+      "stage": 2,
+      "order": 1,
+      "maxTrackedWins": 100,
+      "rewardCards": [
+        {
+          "wins": 10,
+          "cardId": 330,
+          "number": "330",
+          "nameJa": "森",
+          "nameKo": "숲",
+          "labelKo": "인섹터 하가에게 누적 10승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 20,
+          "cardId": 50,
+          "number": "050",
+          "nameJa": "昆虫人間",
+          "nameKo": "곤충인간",
+          "labelKo": "인섹터 하가에게 누적 20승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 30,
+          "cardId": 305,
+          "number": "305",
+          "nameJa": "レーザー砲機甲鎧",
+          "nameKo": "레이저포 기갑갑옷",
+          "labelKo": "인섹터 하가에게 누적 30승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 40,
+          "cardId": 53,
+          "number": "053",
+          "nameJa": "キラー・ビー",
+          "nameKo": "킬러 비",
+          "labelKo": "인섹터 하가에게 누적 40승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 50,
+          "cardId": 306,
+          "number": "306",
+          "nameJa": "火器付機甲鎧",
+          "nameKo": "화기부착 기갑갑옷",
+          "labelKo": "인섹터 하가에게 누적 50승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 60,
+          "cardId": 54,
+          "number": "054",
+          "nameJa": "ゴキボール",
+          "nameKo": "고키볼",
+          "labelKo": "인섹터 하가에게 누적 60승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 70,
+          "cardId": 49,
+          "number": "049",
+          "nameJa": "ビック・アント",
+          "nameKo": "빅 앤트",
+          "labelKo": "인섹터 하가에게 누적 70승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 80,
+          "cardId": 55,
+          "number": "055",
+          "nameJa": "吸血ノミ",
+          "nameKo": "흡혈 벼룩",
+          "labelKo": "인섹터 하가에게 누적 80승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 90,
+          "cardId": 52,
+          "number": "052",
+          "nameJa": "ヘラクレス・ビートル",
+          "nameKo": "헤라클레스 비틀",
+          "labelKo": "인섹터 하가에게 누적 90승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 100,
+          "cardId": 278,
+          "number": "278",
+          "nameJa": "プチモス",
+          "nameKo": "쁘띠 모스",
+          "labelKo": "인섹터 하가에게 누적 100승하면 확정 보상으로 획득"
+        }
+      ],
+      "randomDropCards": [
+        {
+          "cardId": 49,
+          "number": "049",
+          "nameJa": "ビック・アント",
+          "nameKo": "빅 앤트",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "인섹터 하가에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 50,
+          "number": "050",
+          "nameJa": "昆虫人間",
+          "nameKo": "곤충인간",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "인섹터 하가에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 52,
+          "number": "052",
+          "nameJa": "ヘラクレス・ビートル",
+          "nameKo": "헤라클레스 비틀",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "인섹터 하가에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 53,
+          "number": "053",
+          "nameJa": "キラー・ビー",
+          "nameKo": "킬러 비",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "인섹터 하가에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 54,
+          "number": "054",
+          "nameJa": "ゴキボール",
+          "nameKo": "고키볼",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "인섹터 하가에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 55,
+          "number": "055",
+          "nameJa": "吸血ノミ",
+          "nameKo": "흡혈 벼룩",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "인섹터 하가에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 116,
+          "number": "116",
+          "nameJa": "ナイトメア・スコーピオン",
+          "nameKo": "나이트메어 스콜피온",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "인섹터 하가에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 141,
+          "number": "141",
+          "nameJa": "デビルツムリ",
+          "nameKo": "데빌 달팽이",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "인섹터 하가에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 209,
+          "number": "209",
+          "nameJa": "ダークキラー",
+          "nameKo": "다크 킬러",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "인섹터 하가에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 221,
+          "number": "221",
+          "nameJa": "蜘蛛男",
+          "nameKo": "거미남",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "인섹터 하가에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 231,
+          "number": "231",
+          "nameJa": "ウッド・ジョーカー",
+          "nameKo": "우드 조커",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "인섹터 하가에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 235,
+          "number": "235",
+          "nameJa": "森の住人 ウダン",
+          "nameKo": "숲의 주민 우단",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "인섹터 하가에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 305,
+          "number": "305",
+          "nameJa": "レーザー砲機甲鎧",
+          "nameKo": "레이저포 기갑갑옷",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "인섹터 하가에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 306,
+          "number": "306",
+          "nameJa": "火器付機甲鎧",
+          "nameKo": "화기부착 기갑갑옷",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "인섹터 하가에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 330,
+          "number": "330",
+          "nameJa": "森",
+          "nameKo": "숲",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "인섹터 하가에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 339,
+          "number": "339",
+          "nameJa": "レッド・ポーション",
+          "nameKo": "레드 포션",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "인섹터 하가에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 344,
+          "number": "344",
+          "nameJa": "ファイヤー・ボール",
+          "nameKo": "파이어 볼",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "인섹터 하가에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        }
+      ],
+      "obtainableCardIds": [
+        49,
+        50,
+        52,
+        53,
+        54,
+        55,
+        116,
+        141,
+        209,
+        221,
+        231,
+        235,
+        278,
+        305,
+        306,
+        330,
+        339,
+        344
+      ],
+      "totalObtainable": 18
+    },
+    {
+      "id": "npc-2-2",
+      "nameKo": "쿠자크 마이",
+      "nameJa": "孔雀舞",
+      "stage": 2,
+      "order": 2,
+      "maxTrackedWins": 100,
+      "rewardCards": [
+        {
+          "wins": 10,
+          "cardId": 332,
+          "number": "332",
+          "nameJa": "山",
+          "nameKo": "산",
+          "labelKo": "쿠자크 마이에게 누적 10승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 20,
+          "cardId": 327,
+          "number": "327",
+          "nameJa": "フォロー・ウィンド",
+          "nameKo": "팔로우 윈드",
+          "labelKo": "쿠자크 마이에게 누적 20승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 30,
+          "cardId": 62,
+          "number": "062",
+          "nameJa": "ハーピィ・レディ",
+          "nameKo": "해피 레이디",
+          "labelKo": "쿠자크 마이에게 누적 30승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 40,
+          "cardId": 318,
+          "number": "318",
+          "nameJa": "万華鏡－華麗なる分身－",
+          "nameKo": "만화경 -화려한 분신-",
+          "labelKo": "쿠자크 마이에게 누적 40승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 50,
+          "cardId": 272,
+          "number": "272",
+          "nameJa": "マブラス",
+          "nameKo": "마브라스",
+          "labelKo": "쿠자크 마이에게 누적 50승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 60,
+          "cardId": 316,
+          "number": "316",
+          "nameJa": "電撃鞭",
+          "nameKo": "전격 채찍",
+          "labelKo": "쿠자크 마이에게 누적 60승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 70,
+          "cardId": 117,
+          "number": "117",
+          "nameJa": "本の精霊 ホーク・ビショップ",
+          "nameKo": "책의 정령 호크 비숍",
+          "labelKo": "쿠자크 마이에게 누적 70승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 80,
+          "cardId": 125,
+          "number": "125",
+          "nameJa": "セイント・バード",
+          "nameKo": "세인트 버드",
+          "labelKo": "쿠자크 마이에게 누적 80승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 90,
+          "cardId": 317,
+          "number": "317",
+          "nameJa": "サイバー・ボンテージ",
+          "nameKo": "사이버 본디지",
+          "labelKo": "쿠자크 마이에게 누적 90승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 100,
+          "cardId": 63,
+          "number": "063",
+          "nameJa": "ハーピィ・レディ三姉妹",
+          "nameKo": "해피 레이디 세 자매",
+          "labelKo": "쿠자크 마이에게 누적 100승하면 확정 보상으로 획득"
+        }
+      ],
+      "randomDropCards": [
+        {
+          "cardId": 13,
+          "number": "013",
+          "nameJa": "タイホーン",
+          "nameKo": "타이혼",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 62,
+          "number": "062",
+          "nameJa": "ハーピィ・レディ",
+          "nameKo": "해피 레이디",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 106,
+          "number": "106",
+          "nameJa": "風の精霊",
+          "nameKo": "바람의 정령",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 109,
+          "number": "109",
+          "nameJa": "心眼の女神",
+          "nameKo": "심안의 여신",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 117,
+          "number": "117",
+          "nameJa": "本の精霊 ホーク・ビショップ",
+          "nameKo": "책의 정령 호크 비숍",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 125,
+          "number": "125",
+          "nameJa": "セイント・バード",
+          "nameKo": "세인트 버드",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 128,
+          "number": "128",
+          "nameJa": "ラムーン",
+          "nameKo": "라문",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 129,
+          "number": "129",
+          "nameJa": "眠り子",
+          "nameKo": "잠든 아이",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 170,
+          "number": "170",
+          "nameJa": "ハープの精",
+          "nameKo": "하프의 정령",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 180,
+          "number": "180",
+          "nameJa": "アルラウネ",
+          "nameKo": "알라우네",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 186,
+          "number": "186",
+          "nameJa": "ミラージュ",
+          "nameKo": "미라지",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 192,
+          "number": "192",
+          "nameJa": "キーメイス",
+          "nameKo": "키 메이스",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 207,
+          "number": "207",
+          "nameJa": "スピック",
+          "nameKo": "스픽",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 208,
+          "number": "208",
+          "nameJa": "プチテンシ",
+          "nameKo": "쁘띠 천사",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 216,
+          "number": "216",
+          "nameJa": "ドリアード",
+          "nameKo": "드리아드",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 234,
+          "number": "234",
+          "nameJa": "斬首の美女",
+          "nameKo": "참수의 미녀",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 239,
+          "number": "239",
+          "nameJa": "ヴィシュワ・ランディー",
+          "nameKo": "비슈와 랜디",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 243,
+          "number": "243",
+          "nameJa": "ウォーター・エレメント",
+          "nameKo": "워터 엘리먼트",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 249,
+          "number": "249",
+          "nameJa": "水の踊り子",
+          "nameKo": "물의 무희",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 251,
+          "number": "251",
+          "nameJa": "恍惚のマーメイド",
+          "nameKo": "황홀한 인어",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 252,
+          "number": "252",
+          "nameJa": "キャッツ・フェアリー",
+          "nameKo": "캣츠 페어리",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 253,
+          "number": "253",
+          "nameJa": "エンジェル・魔女",
+          "nameKo": "엔젤 위치",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 260,
+          "number": "260",
+          "nameJa": "月の女神 エルザェム",
+          "nameKo": "달의 여신 엘자임",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 266,
+          "number": "266",
+          "nameJa": "剣の女王",
+          "nameKo": "검의 여왕",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 272,
+          "number": "272",
+          "nameJa": "マブラス",
+          "nameKo": "마브라스",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 280,
+          "number": "280",
+          "nameJa": "王座の守護者",
+          "nameKo": "왕좌의 수호자",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 296,
+          "number": "296",
+          "nameJa": "一眼の盾竜",
+          "nameKo": "외눈의 방패용",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 299,
+          "number": "299",
+          "nameJa": "音女",
+          "nameKo": "음녀",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 300,
+          "number": "300",
+          "nameJa": "ドレイク",
+          "nameKo": "드레이크",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 316,
+          "number": "316",
+          "nameJa": "電撃鞭",
+          "nameKo": "전격 채찍",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 317,
+          "number": "317",
+          "nameJa": "サイバー・ボンテージ",
+          "nameKo": "사이버 본디지",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 318,
+          "number": "318",
+          "nameJa": "万華鏡－華麗なる分身－",
+          "nameKo": "만화경 -화려한 분신-",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 327,
+          "number": "327",
+          "nameJa": "フォロー・ウィンド",
+          "nameKo": "팔로우 윈드",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 332,
+          "number": "332",
+          "nameJa": "山",
+          "nameKo": "산",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 339,
+          "number": "339",
+          "nameJa": "レッド・ポーション",
+          "nameKo": "레드 포션",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 344,
+          "number": "344",
+          "nameJa": "ファイヤー・ボール",
+          "nameKo": "파이어 볼",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "쿠자크 마이에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        }
+      ],
+      "obtainableCardIds": [
+        13,
+        62,
+        63,
+        106,
+        109,
+        117,
+        125,
+        128,
+        129,
+        170,
+        180,
+        186,
+        192,
+        207,
+        208,
+        216,
+        234,
+        239,
+        243,
+        249,
+        251,
+        252,
+        253,
+        260,
+        266,
+        272,
+        280,
+        296,
+        299,
+        300,
+        316,
+        317,
+        318,
+        327,
+        332,
+        339,
+        344
+      ],
+      "totalObtainable": 37
+    },
+    {
+      "id": "npc-2-3",
+      "nameKo": "다이노서 류자키",
+      "nameJa": "ダイナソー竜崎",
+      "stage": 2,
+      "order": 3,
+      "maxTrackedWins": 100,
+      "rewardCards": [
+        {
+          "wins": 10,
+          "cardId": 331,
+          "number": "331",
+          "nameJa": "荒野",
+          "nameKo": "황야",
+          "labelKo": "다이노서 류자키에게 누적 10승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 20,
+          "cardId": 326,
+          "number": "326",
+          "nameJa": "体温の上昇",
+          "nameKo": "체온 상승",
+          "labelKo": "다이노서 류자키에게 누적 20승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 30,
+          "cardId": 80,
+          "number": "080",
+          "nameJa": "ワイルド・ラプター",
+          "nameKo": "와일드 랩터",
+          "labelKo": "다이노서 류자키에게 누적 30승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 40,
+          "cardId": 81,
+          "number": "081",
+          "nameJa": "屍を貪る竜",
+          "nameKo": "시체를 탐하는 용",
+          "labelKo": "다이노서 류자키에게 누적 40승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 50,
+          "cardId": 11,
+          "number": "011",
+          "nameJa": "剣竜",
+          "nameKo": "검룡",
+          "labelKo": "다이노서 류자키에게 누적 50승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 60,
+          "cardId": 80,
+          "number": "080",
+          "nameJa": "ワイルド・ラプター",
+          "nameKo": "와일드 랩터",
+          "labelKo": "다이노서 류자키에게 누적 60승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 70,
+          "cardId": 81,
+          "number": "081",
+          "nameJa": "屍を貪る竜",
+          "nameKo": "시체를 탐하는 용",
+          "labelKo": "다이노서 류자키에게 누적 70승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 80,
+          "cardId": 11,
+          "number": "011",
+          "nameJa": "剣竜",
+          "nameKo": "검룡",
+          "labelKo": "다이노서 류자키에게 누적 80승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 90,
+          "cardId": 79,
+          "number": "079",
+          "nameJa": "メガザウラー",
+          "nameKo": "메가자우러",
+          "labelKo": "다이노서 류자키에게 누적 90승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 100,
+          "cardId": 32,
+          "number": "032",
+          "nameJa": "二頭を持つキング・レックス",
+          "nameKo": "두 머리를 가진 킹 렉스",
+          "labelKo": "다이노서 류자키에게 누적 100승하면 확정 보상으로 획득"
+        }
+      ],
+      "randomDropCards": [
+        {
+          "cardId": 11,
+          "number": "011",
+          "nameJa": "剣竜",
+          "nameKo": "검룡",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "다이노서 류자키에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 79,
+          "number": "079",
+          "nameJa": "メガザウラー",
+          "nameKo": "메가자우러",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "다이노서 류자키에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 80,
+          "number": "080",
+          "nameJa": "ワイルド・ラプター",
+          "nameKo": "와일드 랩터",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "다이노서 류자키에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 81,
+          "number": "081",
+          "nameJa": "屍を貪る竜",
+          "nameKo": "시체를 탐하는 용",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "다이노서 류자키에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 105,
+          "number": "105",
+          "nameJa": "トモザウルス",
+          "nameKo": "토모자우루스",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "다이노서 류자키에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 151,
+          "number": "151",
+          "nameJa": "赤き剣のライムンドス",
+          "nameKo": "붉은 검의 라이문도스",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "다이노서 류자키에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 167,
+          "number": "167",
+          "nameJa": "太古の壺",
+          "nameKo": "태고의 항아리",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "다이노서 류자키에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 218,
+          "number": "218",
+          "nameJa": "二つの口を持つ闇の支配者",
+          "nameKo": "두 개의 입을 가진 어둠의 지배자",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "다이노서 류자키에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 237,
+          "number": "237",
+          "nameJa": "はにわ",
+          "nameKo": "하니와",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "다이노서 류자키에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 244,
+          "number": "244",
+          "nameJa": "マグマン",
+          "nameKo": "마그만",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "다이노서 류자키에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 257,
+          "number": "257",
+          "nameJa": "ストーン・アルマジラー",
+          "nameKo": "스톤 아르마딜러",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "다이노서 류자키에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 263,
+          "number": "263",
+          "nameJa": "ウォー・アース",
+          "nameKo": "워 어스",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "다이노서 류자키에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 326,
+          "number": "326",
+          "nameJa": "体温の上昇",
+          "nameKo": "체온 상승",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "다이노서 류자키에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 331,
+          "number": "331",
+          "nameJa": "荒野",
+          "nameKo": "황야",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "다이노서 류자키에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 339,
+          "number": "339",
+          "nameJa": "レッド・ポーション",
+          "nameKo": "레드 포션",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "다이노서 류자키에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 344,
+          "number": "344",
+          "nameJa": "ファイヤー・ボール",
+          "nameKo": "파이어 볼",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "다이노서 류자키에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        }
+      ],
+      "obtainableCardIds": [
+        11,
+        32,
+        79,
+        80,
+        81,
+        105,
+        151,
+        167,
+        218,
+        237,
+        244,
+        257,
+        263,
+        326,
+        331,
+        339,
+        344
+      ],
+      "totalObtainable": 17
+    },
+    {
+      "id": "npc-2-4",
+      "nameKo": "카지키 료타",
+      "nameJa": "梶木漁太",
+      "stage": 2,
+      "order": 4,
+      "maxTrackedWins": 100,
+      "rewardCards": [
+        {
+          "wins": 10,
+          "cardId": 334,
+          "number": "334",
+          "nameJa": "海",
+          "nameKo": "바다",
+          "labelKo": "카지키 료타에게 누적 10승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 20,
+          "cardId": 328,
+          "number": "328",
+          "nameJa": "ポセイドンの力",
+          "nameKo": "포세이돈의 힘",
+          "labelKo": "카지키 료타에게 누적 20승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 30,
+          "cardId": 309,
+          "number": "309",
+          "nameJa": "はがねの甲羅",
+          "nameKo": "강철의 갑각",
+          "labelKo": "카지키 료타에게 누적 30승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 40,
+          "cardId": 70,
+          "number": "070",
+          "nameJa": "デビル・クラーケン",
+          "nameKo": "데빌 크라켄",
+          "labelKo": "카지키 료타에게 누적 40승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 50,
+          "cardId": 71,
+          "number": "071",
+          "nameJa": "ジェリーフィッシュ",
+          "nameKo": "젤리피시",
+          "labelKo": "카지키 료타에게 누적 50승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 60,
+          "cardId": 73,
+          "number": "073",
+          "nameJa": "海竜神",
+          "nameKo": "해룡신",
+          "labelKo": "카지키 료타에게 누적 60승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 70,
+          "cardId": 70,
+          "number": "070",
+          "nameJa": "デビル・クラーケン",
+          "nameKo": "데빌 크라켄",
+          "labelKo": "카지키 료타에게 누적 70승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 80,
+          "cardId": 71,
+          "number": "071",
+          "nameJa": "ジェリーフィッシュ",
+          "nameKo": "젤리피시",
+          "labelKo": "카지키 료타에게 누적 80승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 90,
+          "cardId": 73,
+          "number": "073",
+          "nameJa": "海竜神",
+          "nameKo": "해룡신",
+          "labelKo": "카지키 료타에게 누적 90승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 100,
+          "cardId": 337,
+          "number": "337",
+          "nameJa": "サンダー・ボルト",
+          "nameKo": "썬더 볼트",
+          "labelKo": "카지키 료타에게 누적 100승하면 확정 보상으로 획득"
+        }
+      ],
+      "randomDropCards": [
+        {
+          "cardId": 70,
+          "number": "070",
+          "nameJa": "デビル・クラーケン",
+          "nameKo": "데빌 크라켄",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 71,
+          "number": "071",
+          "nameJa": "ジェリーフィッシュ",
+          "nameKo": "젤리피시",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 73,
+          "number": "073",
+          "nameJa": "海竜神",
+          "nameKo": "해룡신",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 131,
+          "number": "131",
+          "nameJa": "オクトバーサー",
+          "nameKo": "옥토버서",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 140,
+          "number": "140",
+          "nameJa": "トードマスター",
+          "nameKo": "토드 마스터",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 150,
+          "number": "150",
+          "nameJa": "カクタス",
+          "nameKo": "캑터스",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 152,
+          "number": "152",
+          "nameJa": "とろける赤き影",
+          "nameKo": "녹아내리는 붉은 그림자",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 177,
+          "number": "177",
+          "nameJa": "モンスタートル",
+          "nameKo": "몬스터 터틀",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 193,
+          "number": "193",
+          "nameJa": "タートル・タイガー",
+          "nameKo": "터틀 타이거",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 196,
+          "number": "196",
+          "nameJa": "アンモ・ナイト",
+          "nameKo": "암모 나이트",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 199,
+          "number": "199",
+          "nameJa": "ペンギン・ナイト",
+          "nameKo": "펭귄 나이트",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 205,
+          "number": "205",
+          "nameJa": "ドローバ",
+          "nameKo": "드로바",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 206,
+          "number": "206",
+          "nameJa": "グロス",
+          "nameKo": "그로스",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 213,
+          "number": "213",
+          "nameJa": "アクア・マドール",
+          "nameKo": "아쿠아 마도르",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 223,
+          "number": "223",
+          "nameJa": "轟きの大海蛇",
+          "nameKo": "울부짖는 대형 바다뱀",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 227,
+          "number": "227",
+          "nameJa": "ヒトデンチャク",
+          "nameKo": "불가사리 촉수",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 230,
+          "number": "230",
+          "nameJa": "レア・フィッシュ",
+          "nameKo": "레어 피시",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 243,
+          "number": "243",
+          "nameJa": "ウォーター・エレメント",
+          "nameKo": "워터 엘리먼트",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 247,
+          "number": "247",
+          "nameJa": "ルート・ウォーター",
+          "nameKo": "루트 워터",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 249,
+          "number": "249",
+          "nameJa": "水の踊り子",
+          "nameKo": "물의 무희",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 250,
+          "number": "250",
+          "nameJa": "氷",
+          "nameKo": "얼음",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 251,
+          "number": "251",
+          "nameJa": "恍惚のマーメイド",
+          "nameKo": "황홀한 인어",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 258,
+          "number": "258",
+          "nameJa": "沼地の魔獣王",
+          "nameKo": "늪지의 마수왕",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 265,
+          "number": "265",
+          "nameJa": "怒りの海王",
+          "nameKo": "분노의 해왕",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 270,
+          "number": "270",
+          "nameJa": "ウェザ",
+          "nameKo": "웨자",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 289,
+          "number": "289",
+          "nameJa": "チェンジ・スライム",
+          "nameKo": "체인지 슬라임",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 292,
+          "number": "292",
+          "nameJa": "サイコ・カッパー",
+          "nameKo": "사이코 캇파",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 309,
+          "number": "309",
+          "nameJa": "はがねの甲羅",
+          "nameKo": "강철의 갑각",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 328,
+          "number": "328",
+          "nameJa": "ポセイドンの力",
+          "nameKo": "포세이돈의 힘",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 334,
+          "number": "334",
+          "nameJa": "海",
+          "nameKo": "바다",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 339,
+          "number": "339",
+          "nameJa": "レッド・ポーション",
+          "nameKo": "레드 포션",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 344,
+          "number": "344",
+          "nameJa": "ファイヤー・ボール",
+          "nameKo": "파이어 볼",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카지키 료타에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        }
+      ],
+      "obtainableCardIds": [
+        70,
+        71,
+        73,
+        131,
+        140,
+        150,
+        152,
+        177,
+        193,
+        196,
+        199,
+        205,
+        206,
+        213,
+        223,
+        227,
+        230,
+        243,
+        247,
+        249,
+        250,
+        251,
+        258,
+        265,
+        270,
+        289,
+        292,
+        309,
+        328,
+        334,
+        337,
+        339,
+        344
+      ],
+      "totalObtainable": 33
+    },
+    {
+      "id": "npc-2-5",
+      "nameKo": "카이바 세토",
+      "nameJa": "海馬瀬人",
+      "stage": 2,
+      "order": 5,
+      "maxTrackedWins": 100,
+      "rewardCards": [
+        {
+          "wins": 10,
+          "cardId": 302,
+          "number": "302",
+          "nameJa": "闇の破神剣",
+          "nameKo": "어둠의 파신검",
+          "labelKo": "카이바 세토에게 누적 10승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 20,
+          "cardId": 321,
+          "number": "321",
+          "nameJa": "悪魔のくちづけ",
+          "nameKo": "악마의 키스",
+          "labelKo": "카이바 세토에게 누적 20승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 30,
+          "cardId": 5,
+          "number": "005",
+          "nameJa": "ガーゴイル",
+          "nameKo": "가고일",
+          "labelKo": "카이바 세토에게 누적 30승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 40,
+          "cardId": 77,
+          "number": "077",
+          "nameJa": "グラップラー",
+          "nameKo": "그래플러",
+          "labelKo": "카이바 세토에게 누적 40승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 50,
+          "cardId": 91,
+          "number": "091",
+          "nameJa": "ケンタウロス",
+          "nameKo": "켄타우로스",
+          "labelKo": "카이바 세토에게 누적 50승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 60,
+          "cardId": 23,
+          "number": "023",
+          "nameJa": "邪悪なるワーム・ビースト",
+          "nameKo": "사악한 웜 비스트",
+          "labelKo": "카이바 세토에게 누적 60승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 70,
+          "cardId": 26,
+          "number": "026",
+          "nameJa": "ミノタウルス",
+          "nameKo": "미노타우로스",
+          "labelKo": "카이바 세토에게 누적 70승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 80,
+          "cardId": 33,
+          "number": "033",
+          "nameJa": "ジャッジ・マン",
+          "nameKo": "저지 맨",
+          "labelKo": "카이바 세토에게 누적 80승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 90,
+          "cardId": 90,
+          "number": "090",
+          "nameJa": "逆転の女神",
+          "nameKo": "역전의 여신",
+          "labelKo": "카이바 세토에게 누적 90승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 100,
+          "cardId": 1,
+          "number": "001",
+          "nameJa": "青眼の白龍",
+          "nameKo": "푸른 눈의 백룡",
+          "labelKo": "카이바 세토에게 누적 100승하면 확정 보상으로 획득"
+        }
+      ],
+      "randomDropCards": [
+        {
+          "cardId": 3,
+          "number": "003",
+          "nameJa": "サイクロプス",
+          "nameKo": "사이클롭스",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 5,
+          "number": "005",
+          "nameJa": "ガーゴイル",
+          "nameKo": "가고일",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 23,
+          "number": "023",
+          "nameJa": "邪悪なるワーム・ビースト",
+          "nameKo": "사악한 웜 비스트",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 26,
+          "number": "026",
+          "nameJa": "ミノタウルス",
+          "nameKo": "미노타우로스",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 33,
+          "number": "033",
+          "nameJa": "ジャッジ・マン",
+          "nameKo": "저지 맨",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 34,
+          "number": "034",
+          "nameJa": "闇・道化師のサギー",
+          "nameKo": "어둠의 어릿광대 사기",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 77,
+          "number": "077",
+          "nameJa": "グラップラー",
+          "nameKo": "그래플러",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 90,
+          "number": "090",
+          "nameJa": "逆転の女神",
+          "nameKo": "역전의 여신",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 91,
+          "number": "091",
+          "nameJa": "ケンタウロス",
+          "nameKo": "켄타우로스",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 111,
+          "number": "111",
+          "nameJa": "死の沈黙の天使 ドマ",
+          "nameKo": "죽음의 침묵의 천사 도마",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 115,
+          "number": "115",
+          "nameJa": "カオス・ウィザード",
+          "nameKo": "카오스 위저드",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 126,
+          "number": "126",
+          "nameJa": "戦いの神 オリオン",
+          "nameKo": "전투의 신 오리온",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 136,
+          "number": "136",
+          "nameJa": "魔人デスサタン",
+          "nameKo": "마인 데스사탄",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 163,
+          "number": "163",
+          "nameJa": "サファイヤ・リサーク",
+          "nameKo": "사파이어 리사크",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 164,
+          "number": "164",
+          "nameJa": "ゼミアの神",
+          "nameKo": "제미아의 신",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 165,
+          "number": "165",
+          "nameJa": "ジャジメント・ザ・ハンド",
+          "nameKo": "저지먼트 더 핸드",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 168,
+          "number": "168",
+          "nameJa": "暗黒火炎龍",
+          "nameKo": "암흑화염룡",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 193,
+          "number": "193",
+          "nameJa": "タートル・タイガー",
+          "nameKo": "터틀 타이거",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 201,
+          "number": "201",
+          "nameJa": "キラーパンダ",
+          "nameKo": "킬러 판다",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 204,
+          "number": "204",
+          "nameJa": "マキャノン",
+          "nameKo": "마캐논",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 223,
+          "number": "223",
+          "nameJa": "轟きの大海蛇",
+          "nameKo": "울부짖는 대형 바다뱀",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 225,
+          "number": "225",
+          "nameJa": "呪われし魔剣",
+          "nameKo": "저주받은 마검",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 248,
+          "number": "248",
+          "nameJa": "マスター・アン・エキスパート",
+          "nameKo": "마스터 앤 엑스퍼트",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 272,
+          "number": "272",
+          "nameJa": "マブラス",
+          "nameKo": "마브라스",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 275,
+          "number": "275",
+          "nameJa": "陸戦型 バグロス",
+          "nameKo": "육전형 버그로스",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 281,
+          "number": "281",
+          "nameJa": "バーサーカー",
+          "nameKo": "버서커",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 284,
+          "number": "284",
+          "nameJa": "陰陽師 タオ",
+          "nameKo": "음양사 타오",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 286,
+          "number": "286",
+          "nameJa": "ゲート・キーパー",
+          "nameKo": "게이트 키퍼",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 287,
+          "number": "287",
+          "nameJa": "黒い影の鬼王",
+          "nameKo": "검은 그림자의 귀왕",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 291,
+          "number": "291",
+          "nameJa": "炎の魔神",
+          "nameKo": "화염의 마신",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 299,
+          "number": "299",
+          "nameJa": "音女",
+          "nameKo": "음녀",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 302,
+          "number": "302",
+          "nameJa": "闇の破神剣",
+          "nameKo": "어둠의 파신검",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 321,
+          "number": "321",
+          "nameJa": "悪魔のくちづけ",
+          "nameKo": "악마의 키스",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카이바 세토에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        }
+      ],
+      "obtainableCardIds": [
+        1,
+        3,
+        5,
+        23,
+        26,
+        33,
+        34,
+        77,
+        90,
+        91,
+        111,
+        115,
+        126,
+        136,
+        163,
+        164,
+        165,
+        168,
+        193,
+        201,
+        204,
+        223,
+        225,
+        248,
+        272,
+        275,
+        281,
+        284,
+        286,
+        287,
+        291,
+        299,
+        302,
+        321
+      ],
+      "totalObtainable": 34
+    },
+    {
+      "id": "npc-2-6",
+      "nameKo": "카이바 모쿠바",
+      "nameJa": "海馬モクバ",
+      "stage": 2,
+      "order": 6,
+      "maxTrackedWins": 100,
+      "rewardCards": [
+        {
+          "wins": 10,
+          "cardId": 336,
+          "number": "336",
+          "nameJa": "ブラック・ホール",
+          "nameKo": "블랙 홀",
+          "labelKo": "카이바 모쿠바에게 누적 10승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 20,
+          "cardId": 313,
+          "number": "313",
+          "nameJa": "光の角",
+          "nameKo": "빛의 뿔",
+          "labelKo": "카이바 모쿠바에게 누적 20승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 30,
+          "cardId": 324,
+          "number": "324",
+          "nameJa": "覚醒",
+          "nameKo": "각성",
+          "labelKo": "카이바 모쿠바에게 누적 30승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 40,
+          "cardId": 75,
+          "number": "075",
+          "nameJa": "人喰い植物",
+          "nameKo": "식인 식물",
+          "labelKo": "카이바 모쿠바에게 누적 40승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 50,
+          "cardId": 102,
+          "number": "102",
+          "nameJa": "闇の仮面",
+          "nameKo": "어둠의 가면",
+          "labelKo": "카이바 모쿠바에게 누적 50승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 60,
+          "cardId": 76,
+          "number": "076",
+          "nameJa": "クロコダイラス",
+          "nameKo": "크로코다일러스",
+          "labelKo": "카이바 모쿠바에게 누적 60승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 70,
+          "cardId": 51,
+          "number": "051",
+          "nameJa": "鎧蜥蜴",
+          "nameKo": "갑옷도마뱀",
+          "labelKo": "카이바 모쿠바에게 누적 70승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 80,
+          "cardId": 66,
+          "number": "066",
+          "nameJa": "魔物の狩人",
+          "nameKo": "마물의 사냥꾼",
+          "labelKo": "카이바 모쿠바에게 누적 80승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 90,
+          "cardId": 234,
+          "number": "234",
+          "nameJa": "斬首の美女",
+          "nameKo": "참수의 미녀",
+          "labelKo": "카이바 모쿠바에게 누적 90승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 100,
+          "cardId": 17,
+          "number": "017",
+          "nameJa": "封印されし者の右足",
+          "nameKo": "봉인된 자의 오른쪽 다리",
+          "labelKo": "카이바 모쿠바에게 누적 100승하면 확정 보상으로 획득"
+        }
+      ],
+      "randomDropCards": [
+        {
+          "cardId": 8,
+          "number": "008",
+          "nameJa": "きのこマン",
+          "nameKo": "버섯맨",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 9,
+          "number": "009",
+          "nameJa": "ヘルバウンド",
+          "nameKo": "헬바운드",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 24,
+          "number": "024",
+          "nameJa": "ワイト",
+          "nameKo": "와이트",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 58,
+          "number": "058",
+          "nameJa": "クリボー",
+          "nameKo": "크리보",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 66,
+          "number": "066",
+          "nameJa": "魔物の狩人",
+          "nameKo": "마물의 사냥꾼",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 75,
+          "number": "075",
+          "nameJa": "人喰い植物",
+          "nameKo": "식인 식물",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 76,
+          "number": "076",
+          "nameJa": "クロコダイラス",
+          "nameKo": "크로코다일러스",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 102,
+          "number": "102",
+          "nameJa": "闇の仮面",
+          "nameKo": "어둠의 가면",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 110,
+          "number": "110",
+          "nameJa": "東方の英雄",
+          "nameKo": "동방의 영웅",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 113,
+          "number": "113",
+          "nameJa": "ダーク・グレイ",
+          "nameKo": "다크 그레이",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 114,
+          "number": "114",
+          "nameJa": "ホワイト・シーフ",
+          "nameKo": "화이트 시프",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 118,
+          "number": "118",
+          "nameJa": "物陰の協力者",
+          "nameKo": "그늘의 협력자",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 121,
+          "number": "121",
+          "nameJa": "眠れる獅子",
+          "nameKo": "잠자는 사자",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 122,
+          "number": "122",
+          "nameJa": "ヤマタノ竜絵巻",
+          "nameKo": "야마타노 용 두루마리",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 123,
+          "number": "123",
+          "nameJa": "ダーク・プラント",
+          "nameKo": "다크 플랜트",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 129,
+          "number": "129",
+          "nameJa": "眠り子",
+          "nameKo": "잠든 아이",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 130,
+          "number": "130",
+          "nameJa": "ウェザー・コントロール",
+          "nameKo": "웨더 컨트롤",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 133,
+          "number": "133",
+          "nameJa": "炎の騎士 キラー",
+          "nameKo": "화염의 기사 킬러",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 134,
+          "number": "134",
+          "nameJa": "聖なる鎖",
+          "nameKo": "성스러운 사슬",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 135,
+          "number": "135",
+          "nameJa": "死者の腕",
+          "nameKo": "죽은 자의 팔",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 137,
+          "number": "137",
+          "nameJa": "なぞの手",
+          "nameKo": "수수께끼의 손",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 143,
+          "number": "143",
+          "nameJa": "時の魔人 ネクロランサ",
+          "nameKo": "시간의 마인 네크로랜서",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 144,
+          "number": "144",
+          "nameJa": "風の番人 ジン",
+          "nameKo": "바람의 파수꾼 진",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 145,
+          "number": "145",
+          "nameJa": "魅惑の怪盗",
+          "nameKo": "매혹의 괴도",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 147,
+          "number": "147",
+          "nameJa": "モンスター・エッグ",
+          "nameKo": "몬스터 에그",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 148,
+          "number": "148",
+          "nameJa": "闇を司る影",
+          "nameKo": "어둠을 다스리는 그림자",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 154,
+          "number": "154",
+          "nameJa": "ファイヤー・デビル",
+          "nameKo": "파이어 데빌",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 157,
+          "number": "157",
+          "nameJa": "火炎草",
+          "nameKo": "화염초",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 158,
+          "number": "158",
+          "nameJa": "マンイーター",
+          "nameKo": "맨이터",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 159,
+          "number": "159",
+          "nameJa": "ディッグ・ビーク",
+          "nameKo": "디그 비크",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 160,
+          "number": "160",
+          "nameJa": "マグネッツ１号",
+          "nameKo": "마그넷 1호",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 161,
+          "number": "161",
+          "nameJa": "マグネッツ２号",
+          "nameKo": "마그넷 2호",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 166,
+          "number": "166",
+          "nameJa": "謎の傀儡師",
+          "nameKo": "수수께끼의 꼭두각시술사",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 167,
+          "number": "167",
+          "nameJa": "太古の壺",
+          "nameKo": "태고의 항아리",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 172,
+          "number": "172",
+          "nameJa": "アーメイル",
+          "nameKo": "아메일",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 173,
+          "number": "173",
+          "nameJa": "ダーク・プリズナー",
+          "nameKo": "다크 프리즈너",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 174,
+          "number": "174",
+          "nameJa": "ハリケル",
+          "nameKo": "허리켈",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 176,
+          "number": "176",
+          "nameJa": "ファイヤー・アイ",
+          "nameKo": "파이어 아이",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 179,
+          "number": "179",
+          "nameJa": "サターナ",
+          "nameKo": "사타나",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 180,
+          "number": "180",
+          "nameJa": "アルラウネ",
+          "nameKo": "알라우네",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 182,
+          "number": "182",
+          "nameJa": "仮面道化",
+          "nameKo": "가면 광대",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 183,
+          "number": "183",
+          "nameJa": "ホーリー・パワー",
+          "nameKo": "홀리 파워",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 184,
+          "number": "184",
+          "nameJa": "ジャグラー",
+          "nameKo": "저글러",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 185,
+          "number": "185",
+          "nameJa": "コピックス",
+          "nameKo": "코픽스",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 189,
+          "number": "189",
+          "nameJa": "フュージョニスト",
+          "nameKo": "퓨저니스트",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 191,
+          "number": "191",
+          "nameJa": "ララ・ライウーン",
+          "nameKo": "라라 라이운",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 192,
+          "number": "192",
+          "nameJa": "キーメイス",
+          "nameKo": "키 메이스",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 195,
+          "number": "195",
+          "nameJa": "ドローン",
+          "nameKo": "드론",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 196,
+          "number": "196",
+          "nameJa": "アンモ・ナイト",
+          "nameKo": "암모 나이트",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 197,
+          "number": "197",
+          "nameJa": "ゾンビランプ",
+          "nameKo": "좀비 램프",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 198,
+          "number": "198",
+          "nameJa": "ハッピー・ラヴァー",
+          "nameKo": "해피 러버",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 199,
+          "number": "199",
+          "nameJa": "ペンギン・ナイト",
+          "nameKo": "펭귄 나이트",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 200,
+          "number": "200",
+          "nameJa": "プチリュウ",
+          "nameKo": "쁘띠 드래곤",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 202,
+          "number": "202",
+          "nameJa": "デーモン・ビーバー",
+          "nameKo": "데몬 비버",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 203,
+          "number": "203",
+          "nameJa": "ゴースト",
+          "nameKo": "고스트",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 207,
+          "number": "207",
+          "nameJa": "スピック",
+          "nameKo": "스픽",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 208,
+          "number": "208",
+          "nameJa": "プチテンシ",
+          "nameKo": "쁘띠 천사",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 210,
+          "number": "210",
+          "nameJa": "スティング",
+          "nameKo": "스팅",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 211,
+          "number": "211",
+          "nameJa": "サンダー・キッズ",
+          "nameKo": "썬더 키즈",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 212,
+          "number": "212",
+          "nameJa": "バビロン",
+          "nameKo": "바빌론",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 214,
+          "number": "214",
+          "nameJa": "シエンの影武者",
+          "nameKo": "시엔의 그림자 무사",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 224,
+          "number": "224",
+          "nameJa": "トラップ・マスター",
+          "nameKo": "트랩 마스터",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 226,
+          "number": "226",
+          "nameJa": "デス・ストーカー",
+          "nameKo": "데스 스토커",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 229,
+          "number": "229",
+          "nameJa": "命の砂時計",
+          "nameKo": "생명의 모래시계",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 234,
+          "number": "234",
+          "nameJa": "斬首の美女",
+          "nameKo": "참수의 미녀",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 236,
+          "number": "236",
+          "nameJa": "冥界の番人",
+          "nameKo": "명계의 파수꾼",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 237,
+          "number": "237",
+          "nameJa": "はにわ",
+          "nameKo": "하니와",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 238,
+          "number": "238",
+          "nameJa": "ヤシの木",
+          "nameKo": "야자나무",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 239,
+          "number": "239",
+          "nameJa": "ヴィシュワ・ランディー",
+          "nameKo": "비슈와 랜디",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 240,
+          "number": "240",
+          "nameJa": "デス・フット",
+          "nameKo": "데스 풋",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 242,
+          "number": "242",
+          "nameJa": "運命のろうそく",
+          "nameKo": "운명의 촛불",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 243,
+          "number": "243",
+          "nameJa": "ウォーター・エレメント",
+          "nameKo": "워터 엘리먼트",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 252,
+          "number": "252",
+          "nameJa": "キャッツ・フェアリー",
+          "nameKo": "캣츠 페어리",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 254,
+          "number": "254",
+          "nameJa": "未熟な悪魔",
+          "nameKo": "미숙한 악마",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 255,
+          "number": "255",
+          "nameJa": "プリヴェント・ラット",
+          "nameKo": "프리벤트 래트",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 256,
+          "number": "256",
+          "nameJa": "異次元の戦士",
+          "nameKo": "이차원의 전사",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 260,
+          "number": "260",
+          "nameJa": "月の女神 エルザェム",
+          "nameKo": "달의 여신 엘자임",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 262,
+          "number": "262",
+          "nameJa": "アイルの小人剣士",
+          "nameKo": "아일의 소인검사",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 264,
+          "number": "264",
+          "nameJa": "ウィング・エッグ・エルフ",
+          "nameKo": "윙 에그 엘프",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 266,
+          "number": "266",
+          "nameJa": "剣の女王",
+          "nameKo": "검의 여왕",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 267,
+          "number": "267",
+          "nameJa": "悪の無名戦士",
+          "nameKo": "악의 무명전사",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 268,
+          "number": "268",
+          "nameJa": "闇にしたがう者",
+          "nameKo": "어둠을 따르는 자",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 270,
+          "number": "270",
+          "nameJa": "ウェザ",
+          "nameKo": "웨자",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 273,
+          "number": "273",
+          "nameJa": "悟りの老樹",
+          "nameKo": "깨달음의 고목",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 274,
+          "number": "274",
+          "nameJa": "緑樹の霊王",
+          "nameKo": "녹수의 영왕",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 276,
+          "number": "276",
+          "nameJa": "北風と太陽",
+          "nameKo": "북풍과 태양",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 280,
+          "number": "280",
+          "nameJa": "王座の守護者",
+          "nameKo": "왕좌의 수호자",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 282,
+          "number": "282",
+          "nameJa": "スリーピィ",
+          "nameKo": "슬리피",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 285,
+          "number": "285",
+          "nameJa": "デビル・スネーク",
+          "nameKo": "데빌 스네이크",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 289,
+          "number": "289",
+          "nameJa": "チェンジ・スライム",
+          "nameKo": "체인지 슬라임",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 290,
+          "number": "290",
+          "nameJa": "月の使者",
+          "nameKo": "달의 사자",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 293,
+          "number": "293",
+          "nameJa": "伝説の剣豪 MASAKI",
+          "nameKo": "전설의 검호 MASAKI",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 299,
+          "number": "299",
+          "nameJa": "音女",
+          "nameKo": "음녀",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 300,
+          "number": "300",
+          "nameJa": "ドレイク",
+          "nameKo": "드레이크",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 313,
+          "number": "313",
+          "nameJa": "光の角",
+          "nameKo": "빛의 뿔",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 324,
+          "number": "324",
+          "nameJa": "覚醒",
+          "nameKo": "각성",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 336,
+          "number": "336",
+          "nameJa": "ブラック・ホール",
+          "nameKo": "블랙 홀",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 339,
+          "number": "339",
+          "nameJa": "レッド・ポーション",
+          "nameKo": "레드 포션",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 344,
+          "number": "344",
+          "nameJa": "ファイヤー・ボール",
+          "nameKo": "파이어 볼",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "카이바 모쿠바에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        }
+      ],
+      "obtainableCardIds": [
+        8,
+        9,
+        17,
+        24,
+        51,
+        58,
+        66,
+        75,
+        76,
+        102,
+        110,
+        113,
+        114,
+        118,
+        121,
+        122,
+        123,
+        129,
+        130,
+        133,
+        134,
+        135,
+        137,
+        143,
+        144,
+        145,
+        147,
+        148,
+        154,
+        157,
+        158,
+        159,
+        160,
+        161,
+        166,
+        167,
+        172,
+        173,
+        174,
+        176,
+        179,
+        180,
+        182,
+        183,
+        184,
+        185,
+        189,
+        191,
+        192,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        202,
+        203,
+        207,
+        208,
+        210,
+        211,
+        212,
+        214,
+        224,
+        226,
+        229,
+        234,
+        236,
+        237,
+        238,
+        239,
+        240,
+        242,
+        243,
+        252,
+        254,
+        255,
+        256,
+        260,
+        262,
+        264,
+        266,
+        267,
+        268,
+        270,
+        273,
+        274,
+        276,
+        280,
+        282,
+        285,
+        289,
+        290,
+        293,
+        299,
+        300,
+        313,
+        324,
+        336,
+        339,
+        344
+      ],
+      "totalObtainable": 101
+    },
+    {
+      "id": "npc-2-7",
+      "nameKo": "복화술사",
+      "nameJa": "死者の腹話術師",
+      "stage": 2,
+      "order": 7,
+      "maxTrackedWins": 100,
+      "rewardCards": [
+        {
+          "wins": 10,
+          "cardId": 320,
+          "number": "320",
+          "nameJa": "守備封じ",
+          "nameKo": "수비 봉인",
+          "labelKo": "복화술사에게 누적 10승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 20,
+          "cardId": 119,
+          "number": "119",
+          "nameJa": "地獄の裁判",
+          "nameKo": "지옥의 재판",
+          "labelKo": "복화술사에게 누적 20승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 30,
+          "cardId": 233,
+          "number": "233",
+          "nameJa": "暗黒魔神 ナイトメア",
+          "nameKo": "암흑마신 나이트메어",
+          "labelKo": "복화술사에게 누적 30승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 40,
+          "cardId": 163,
+          "number": "163",
+          "nameJa": "サファイヤ・リサーク",
+          "nameKo": "사파이어 리사크",
+          "labelKo": "복화술사에게 누적 40승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 50,
+          "cardId": 165,
+          "number": "165",
+          "nameJa": "ジャジメント・ザ・ハンド",
+          "nameKo": "저지먼트 더 핸드",
+          "labelKo": "복화술사에게 누적 50승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 60,
+          "cardId": 297,
+          "number": "297",
+          "nameJa": "魔界の機械兵",
+          "nameKo": "마계의 기계병",
+          "labelKo": "복화술사에게 누적 60승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 70,
+          "cardId": 136,
+          "number": "136",
+          "nameJa": "魔人デスサタン",
+          "nameKo": "마인 데스사탄",
+          "labelKo": "복화술사에게 누적 70승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 80,
+          "cardId": 275,
+          "number": "275",
+          "nameJa": "陸戦型 バグロス",
+          "nameKo": "육전형 버그로스",
+          "labelKo": "복화술사에게 누적 80승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 90,
+          "cardId": 286,
+          "number": "286",
+          "nameJa": "ゲート・キーパー",
+          "nameKo": "게이트 키퍼",
+          "labelKo": "복화술사에게 누적 90승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 100,
+          "cardId": 19,
+          "number": "019",
+          "nameJa": "封印されし者の右腕",
+          "nameKo": "봉인된 자의 오른팔",
+          "labelKo": "복화술사에게 누적 100승하면 확정 보상으로 획득"
+        }
+      ],
+      "randomDropCards": [
+        {
+          "cardId": 26,
+          "number": "026",
+          "nameJa": "ミノタウルス",
+          "nameKo": "미노타우로스",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 77,
+          "number": "077",
+          "nameJa": "グラップラー",
+          "nameKo": "그래플러",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 112,
+          "number": "112",
+          "nameJa": "命を食する者",
+          "nameKo": "생명을 먹는 자",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 155,
+          "number": "155",
+          "nameJa": "ラーバス",
+          "nameKo": "라바스",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 163,
+          "number": "163",
+          "nameJa": "サファイヤ・リサーク",
+          "nameKo": "사파이어 리사크",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 165,
+          "number": "165",
+          "nameJa": "ジャジメント・ザ・ハンド",
+          "nameKo": "저지먼트 더 핸드",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 166,
+          "number": "166",
+          "nameJa": "謎の傀儡師",
+          "nameKo": "수수께끼의 꼭두각시술사",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 169,
+          "number": "169",
+          "nameJa": "深淵の冥王",
+          "nameKo": "심연의 명왕",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 175,
+          "number": "175",
+          "nameJa": "魔天老",
+          "nameKo": "마천로",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 178,
+          "number": "178",
+          "nameJa": "キラー・ザ・クロー",
+          "nameKo": "킬러 더 클로",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 181,
+          "number": "181",
+          "nameJa": "ダークシェイド",
+          "nameKo": "다크셰이드",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 186,
+          "number": "186",
+          "nameJa": "ミラージュ",
+          "nameKo": "미라지",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 190,
+          "number": "190",
+          "nameJa": "レッド・エース",
+          "nameKo": "레드 에이스",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 193,
+          "number": "193",
+          "nameJa": "タートル・タイガー",
+          "nameKo": "터틀 타이거",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 201,
+          "number": "201",
+          "nameJa": "キラーパンダ",
+          "nameKo": "킬러 판다",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 219,
+          "number": "219",
+          "nameJa": "ソリテュード",
+          "nameKo": "솔리튜드",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 236,
+          "number": "236",
+          "nameJa": "冥界の番人",
+          "nameKo": "명계의 파수꾼",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 246,
+          "number": "246",
+          "nameJa": "魂を狩る者",
+          "nameKo": "영혼을 사냥하는 자",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 248,
+          "number": "248",
+          "nameJa": "マスター・アン・エキスパート",
+          "nameKo": "마스터 앤 엑스퍼트",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 256,
+          "number": "256",
+          "nameJa": "異次元の戦士",
+          "nameKo": "이차원의 전사",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 258,
+          "number": "258",
+          "nameJa": "沼地の魔獣王",
+          "nameKo": "늪지의 마수왕",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 259,
+          "number": "259",
+          "nameJa": "古代魔導師",
+          "nameKo": "고대 마도사",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 263,
+          "number": "263",
+          "nameJa": "ウォー・アース",
+          "nameKo": "워 어스",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 264,
+          "number": "264",
+          "nameJa": "ウィング・エッグ・エルフ",
+          "nameKo": "윙 에그 엘프",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 267,
+          "number": "267",
+          "nameJa": "悪の無名戦士",
+          "nameKo": "악의 무명전사",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 270,
+          "number": "270",
+          "nameJa": "ウェザ",
+          "nameKo": "웨자",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 276,
+          "number": "276",
+          "nameJa": "北風と太陽",
+          "nameKo": "북풍과 태양",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 279,
+          "number": "279",
+          "nameJa": "キング・スモーク",
+          "nameKo": "킹 스모크",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 284,
+          "number": "284",
+          "nameJa": "陰陽師 タオ",
+          "nameKo": "음양사 타오",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 290,
+          "number": "290",
+          "nameJa": "月の使者",
+          "nameKo": "달의 사자",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 293,
+          "number": "293",
+          "nameJa": "伝説の剣豪 MASAKI",
+          "nameKo": "전설의 검호 MASAKI",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 294,
+          "number": "294",
+          "nameJa": "魔装騎士 ドラゴネス",
+          "nameKo": "마장기사 드라고네스",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 296,
+          "number": "296",
+          "nameJa": "一眼の盾竜",
+          "nameKo": "외눈의 방패용",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 298,
+          "number": "298",
+          "nameJa": "魔頭を持つ邪竜",
+          "nameKo": "마두를 가진 사룡",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 299,
+          "number": "299",
+          "nameJa": "音女",
+          "nameKo": "음녀",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 320,
+          "number": "320",
+          "nameJa": "守備封じ",
+          "nameKo": "수비 봉인",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 335,
+          "number": "335",
+          "nameJa": "闇",
+          "nameKo": "어둠",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "복화술사에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        }
+      ],
+      "obtainableCardIds": [
+        19,
+        26,
+        77,
+        112,
+        119,
+        136,
+        155,
+        163,
+        165,
+        166,
+        169,
+        175,
+        178,
+        181,
+        186,
+        190,
+        193,
+        201,
+        219,
+        233,
+        236,
+        246,
+        248,
+        256,
+        258,
+        259,
+        263,
+        264,
+        267,
+        270,
+        275,
+        276,
+        279,
+        284,
+        286,
+        290,
+        293,
+        294,
+        296,
+        297,
+        298,
+        299,
+        320,
+        335
+      ],
+      "totalObtainable": 44
+    },
+    {
+      "id": "npc-2-8",
+      "nameKo": "어둠의 플레이어 킬러",
+      "nameJa": "闇のプレイヤーキラー",
+      "stage": 2,
+      "order": 8,
+      "maxTrackedWins": 100,
+      "rewardCards": [
+        {
+          "wins": 10,
+          "cardId": 335,
+          "number": "335",
+          "nameJa": "闇",
+          "nameKo": "어둠",
+          "labelKo": "어둠의 플레이어 킬러에게 누적 10승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 20,
+          "cardId": 303,
+          "number": "303",
+          "nameJa": "闇・エネルギー",
+          "nameKo": "어둠 에너지",
+          "labelKo": "어둠의 플레이어 킬러에게 누적 20승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 30,
+          "cardId": 83,
+          "number": "083",
+          "nameJa": "闇晦ましの城",
+          "nameKo": "어둠을 가리는 성",
+          "labelKo": "어둠의 플레이어 킬러에게 누적 30승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 40,
+          "cardId": 88,
+          "number": "088",
+          "nameJa": "メタル・ガーディアン",
+          "nameKo": "메탈 가디언",
+          "labelKo": "어둠의 플레이어 킬러에게 누적 40승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 50,
+          "cardId": 86,
+          "number": "086",
+          "nameJa": "バロックス",
+          "nameKo": "바록스",
+          "labelKo": "어둠의 플레이어 킬러에게 누적 50승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 60,
+          "cardId": 84,
+          "number": "084",
+          "nameJa": "カードを狩る死神",
+          "nameKo": "카드를 사냥하는 사신",
+          "labelKo": "어둠의 플레이어 킬러에게 누적 60승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 70,
+          "cardId": 281,
+          "number": "281",
+          "nameJa": "バーサーカー",
+          "nameKo": "버서커",
+          "labelKo": "어둠의 플레이어 킬러에게 누적 70승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 80,
+          "cardId": 87,
+          "number": "087",
+          "nameJa": "ダーク・キメラ",
+          "nameKo": "다크 키메라",
+          "labelKo": "어둠의 플레이어 킬러에게 누적 80승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 90,
+          "cardId": 127,
+          "number": "127",
+          "nameJa": "アサシン",
+          "nameKo": "어쌔신",
+          "labelKo": "어둠의 플레이어 킬러에게 누적 90승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 100,
+          "cardId": 85,
+          "number": "085",
+          "nameJa": "闇魔界の覇王",
+          "nameKo": "암흑마계의 패왕",
+          "labelKo": "어둠의 플레이어 킬러에게 누적 100승하면 확정 보상으로 획득"
+        }
+      ],
+      "randomDropCards": [
+        {
+          "cardId": 83,
+          "number": "083",
+          "nameJa": "闇晦ましの城",
+          "nameKo": "어둠을 가리는 성",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 84,
+          "number": "084",
+          "nameJa": "カードを狩る死神",
+          "nameKo": "카드를 사냥하는 사신",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 86,
+          "number": "086",
+          "nameJa": "バロックス",
+          "nameKo": "바록스",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 87,
+          "number": "087",
+          "nameJa": "ダーク・キメラ",
+          "nameKo": "다크 키메라",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 88,
+          "number": "088",
+          "nameJa": "メタル・ガーディアン",
+          "nameKo": "메탈 가디언",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 103,
+          "number": "103",
+          "nameJa": "転職の魔鏡",
+          "nameKo": "전직의 마경",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 162,
+          "number": "162",
+          "nameJa": "悪魔の知恵",
+          "nameKo": "악마의 지혜",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 171,
+          "number": "171",
+          "nameJa": "大王目玉",
+          "nameKo": "대왕눈알",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 187,
+          "number": "187",
+          "nameJa": "ヘルゲート・ディーグ",
+          "nameKo": "헬게이트 디그",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 188,
+          "number": "188",
+          "nameJa": "ファランクス",
+          "nameKo": "팔랑크스",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 194,
+          "number": "194",
+          "nameJa": "魔人 テラ",
+          "nameKo": "마인 테라",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 219,
+          "number": "219",
+          "nameJa": "ソリテュード",
+          "nameKo": "솔리튜드",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 220,
+          "number": "220",
+          "nameJa": "仮面魔導師",
+          "nameKo": "가면마도사",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 222,
+          "number": "222",
+          "nameJa": "ミッドナイト・デビル",
+          "nameKo": "미드나이트 데빌",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 225,
+          "number": "225",
+          "nameJa": "呪われし魔剣",
+          "nameKo": "저주받은 마검",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 232,
+          "number": "232",
+          "nameJa": "マジンガン",
+          "nameKo": "마진건",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 245,
+          "number": "245",
+          "nameJa": "D・ナポレオン",
+          "nameKo": "D 나폴레옹",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 256,
+          "number": "256",
+          "nameJa": "異次元の戦士",
+          "nameKo": "이차원의 전사",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 261,
+          "number": "261",
+          "nameJa": "悪魔の鏡",
+          "nameKo": "악마의 거울",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 269,
+          "number": "269",
+          "nameJa": "破壊神 ヴァサーゴ",
+          "nameKo": "파괴신 바사고",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 271,
+          "number": "271",
+          "nameJa": "メギラス・ライト",
+          "nameKo": "메기라스 라이트",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 277,
+          "number": "277",
+          "nameJa": "ゴーゴン・エッグ",
+          "nameKo": "고르곤 에그",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 281,
+          "number": "281",
+          "nameJa": "バーサーカー",
+          "nameKo": "버서커",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 284,
+          "number": "284",
+          "nameJa": "陰陽師 タオ",
+          "nameKo": "음양사 타오",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 288,
+          "number": "288",
+          "nameJa": "闇の芸術家",
+          "nameKo": "어둠의 예술가",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 294,
+          "number": "294",
+          "nameJa": "魔装騎士 ドラゴネス",
+          "nameKo": "마장기사 드라고네스",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 295,
+          "number": "295",
+          "nameJa": "B・プラント",
+          "nameKo": "B 플랜트",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 297,
+          "number": "297",
+          "nameJa": "魔界の機械兵",
+          "nameKo": "마계의 기계병",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 298,
+          "number": "298",
+          "nameJa": "魔頭を持つ邪竜",
+          "nameKo": "마두를 가진 사룡",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 303,
+          "number": "303",
+          "nameJa": "闇・エネルギー",
+          "nameKo": "어둠 에너지",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 335,
+          "number": "335",
+          "nameJa": "闇",
+          "nameKo": "어둠",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "어둠의 플레이어 킬러에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        }
+      ],
+      "obtainableCardIds": [
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        103,
+        127,
+        162,
+        171,
+        187,
+        188,
+        194,
+        219,
+        220,
+        222,
+        225,
+        232,
+        245,
+        256,
+        261,
+        269,
+        271,
+        277,
+        281,
+        284,
+        288,
+        294,
+        295,
+        297,
+        298,
+        303,
+        335
+      ],
+      "totalObtainable": 33
+    },
+    {
+      "id": "npc-2-9",
+      "nameKo": "밴디트 키스",
+      "nameJa": "バンデット・キース",
+      "stage": 2,
+      "order": 9,
+      "maxTrackedWins": 100,
+      "rewardCards": [
+        {
+          "wins": 10,
+          "cardId": 325,
+          "number": "325",
+          "nameJa": "機械改造工場",
+          "nameKo": "기계 개조 공장",
+          "labelKo": "밴디트 키스에게 누적 10승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 20,
+          "cardId": 322,
+          "number": "322",
+          "nameJa": "紫水晶",
+          "nameKo": "자수정",
+          "labelKo": "밴디트 키스에게 누적 20승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 30,
+          "cardId": 98,
+          "number": "098",
+          "nameJa": "マーダーサーカス・ゾンビ",
+          "nameKo": "머더 서커스 좀비",
+          "labelKo": "밴디트 키스에게 누적 30승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 40,
+          "cardId": 36,
+          "number": "036",
+          "nameJa": "メデューサの亡霊",
+          "nameKo": "메두사의 망령",
+          "labelKo": "밴디트 키스에게 누적 40승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 50,
+          "cardId": 93,
+          "number": "093",
+          "nameJa": "鎧武者斬鬼",
+          "nameKo": "갑옷무사 잔키",
+          "labelKo": "밴디트 키스에게 누적 50승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 60,
+          "cardId": 286,
+          "number": "286",
+          "nameJa": "ゲート・キーパー",
+          "nameKo": "게이트 키퍼",
+          "labelKo": "밴디트 키스에게 누적 60승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 70,
+          "cardId": 94,
+          "number": "094",
+          "nameJa": "地を這うドラゴン",
+          "nameKo": "땅을 기는 드래곤",
+          "labelKo": "밴디트 키스에게 누적 70승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 80,
+          "cardId": 124,
+          "number": "124",
+          "nameJa": "アイアン・ハート",
+          "nameKo": "아이언 하트",
+          "labelKo": "밴디트 키스에게 누적 80승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 90,
+          "cardId": 99,
+          "number": "099",
+          "nameJa": "ゴースト王－パンプキング－",
+          "nameKo": "고스트 왕 펌프킹",
+          "labelKo": "밴디트 키스에게 누적 90승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 100,
+          "cardId": 20,
+          "number": "020",
+          "nameJa": "封印されし者の左腕",
+          "nameKo": "봉인된 자의 왼팔",
+          "labelKo": "밴디트 키스에게 누적 100승하면 확정 보상으로 획득"
+        }
+      ],
+      "randomDropCards": [
+        {
+          "cardId": 36,
+          "number": "036",
+          "nameJa": "メデューサの亡霊",
+          "nameKo": "메두사의 망령",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 93,
+          "number": "093",
+          "nameJa": "鎧武者斬鬼",
+          "nameKo": "갑옷무사 잔키",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 94,
+          "number": "094",
+          "nameJa": "地を這うドラゴン",
+          "nameKo": "땅을 기는 드래곤",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 95,
+          "number": "095",
+          "nameJa": "マーダーサーカス",
+          "nameKo": "머더 서커스",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 96,
+          "number": "096",
+          "nameJa": "鎧武者ゾンビ",
+          "nameKo": "갑옷무사 좀비",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 97,
+          "number": "097",
+          "nameJa": "ドラゴン・ゾンビ",
+          "nameKo": "드래곤 좀비",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 98,
+          "number": "098",
+          "nameJa": "マーダーサーカス・ゾンビ",
+          "nameKo": "머더 서커스 좀비",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 108,
+          "number": "108",
+          "nameJa": "手招きする墓場",
+          "nameKo": "손짓하는 묘지",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 124,
+          "number": "124",
+          "nameJa": "アイアン・ハート",
+          "nameKo": "아이언 하트",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 132,
+          "number": "132",
+          "nameJa": "１３人目の埋葬者",
+          "nameKo": "13번째 매장자",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 135,
+          "number": "135",
+          "nameJa": "死者の腕",
+          "nameKo": "죽은 자의 팔",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 139,
+          "number": "139",
+          "nameJa": "青眼の銀ゾンビ",
+          "nameKo": "푸른 눈의 은 좀비",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 146,
+          "number": "146",
+          "nameJa": "髑髏の寺院",
+          "nameKo": "해골의 사원",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 153,
+          "number": "153",
+          "nameJa": "死神のドクロイゾ",
+          "nameKo": "사신 도쿠로이조",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 154,
+          "number": "154",
+          "nameJa": "ファイヤー・デビル",
+          "nameKo": "파이어 데빌",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 197,
+          "number": "197",
+          "nameJa": "ゾンビランプ",
+          "nameKo": "좀비 램프",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 203,
+          "number": "203",
+          "nameJa": "ゴースト",
+          "nameKo": "고스트",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 215,
+          "number": "215",
+          "nameJa": "フレイム・ゴースト",
+          "nameKo": "플레임 고스트",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 228,
+          "number": "228",
+          "nameJa": "森の屍",
+          "nameKo": "숲의 시체",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 241,
+          "number": "241",
+          "nameJa": "闇の暗殺者",
+          "nameKo": "어둠의 암살자",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 244,
+          "number": "244",
+          "nameJa": "マグマン",
+          "nameKo": "마그만",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 263,
+          "number": "263",
+          "nameJa": "ウォー・アース",
+          "nameKo": "워 어스",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 275,
+          "number": "275",
+          "nameJa": "陸戦型 バグロス",
+          "nameKo": "육전형 버그로스",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 283,
+          "number": "283",
+          "nameJa": "ホログラー",
+          "nameKo": "홀로그라",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 286,
+          "number": "286",
+          "nameJa": "ゲート・キーパー",
+          "nameKo": "게이트 키퍼",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 297,
+          "number": "297",
+          "nameJa": "魔界の機械兵",
+          "nameKo": "마계의 기계병",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 322,
+          "number": "322",
+          "nameJa": "紫水晶",
+          "nameKo": "자수정",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 325,
+          "number": "325",
+          "nameJa": "機械改造工場",
+          "nameKo": "기계 개조 공장",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "밴디트 키스에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        }
+      ],
+      "obtainableCardIds": [
+        20,
+        36,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        108,
+        124,
+        132,
+        135,
+        139,
+        146,
+        153,
+        154,
+        197,
+        203,
+        215,
+        228,
+        241,
+        244,
+        263,
+        275,
+        283,
+        286,
+        297,
+        322,
+        325
+      ],
+      "totalObtainable": 30
+    },
+    {
+      "id": "npc-3-1",
+      "nameKo": "시몬 무란",
+      "nameJa": "シモン・ムーラン",
+      "stage": 3,
+      "order": 1,
+      "maxTrackedWins": 100,
+      "rewardCards": [
+        {
+          "wins": 10,
+          "cardId": 323,
+          "number": "323",
+          "nameJa": "秘術の書",
+          "nameKo": "비술의 서",
+          "labelKo": "시몬 무란에게 누적 10승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 20,
+          "cardId": 311,
+          "number": "311",
+          "nameJa": "黒いペンダント",
+          "nameKo": "검은 펜던트",
+          "labelKo": "시몬 무란에게 누적 20승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 30,
+          "cardId": 304,
+          "number": "304",
+          "nameJa": "デーモンの斧",
+          "nameKo": "데몬의 도끼",
+          "labelKo": "시몬 무란에게 누적 30승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 40,
+          "cardId": 307,
+          "number": "307",
+          "nameJa": "エルフの光",
+          "nameKo": "엘프의 빛",
+          "labelKo": "시몬 무란에게 누적 40승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 50,
+          "cardId": 308,
+          "number": "308",
+          "nameJa": "猛獣の歯",
+          "nameKo": "맹수의 이빨",
+          "labelKo": "시몬 무란에게 누적 50승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 60,
+          "cardId": 213,
+          "number": "213",
+          "nameJa": "アクア・マドール",
+          "nameKo": "아쿠아 마도르",
+          "labelKo": "시몬 무란에게 누적 60승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 70,
+          "cardId": 145,
+          "number": "145",
+          "nameJa": "魅惑の怪盗",
+          "nameKo": "매혹의 괴도",
+          "labelKo": "시몬 무란에게 누적 70승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 80,
+          "cardId": 106,
+          "number": "106",
+          "nameJa": "風の精霊",
+          "nameKo": "바람의 정령",
+          "labelKo": "시몬 무란에게 누적 80승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 90,
+          "cardId": 22,
+          "number": "022",
+          "nameJa": "デーモンの召喚",
+          "nameKo": "데몬 소환",
+          "labelKo": "시몬 무란에게 누적 90승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 100,
+          "cardId": 42,
+          "number": "042",
+          "nameJa": "幻想師・ノー・フェイス",
+          "nameKo": "환상사 노 페이스",
+          "labelKo": "시몬 무란에게 누적 100승하면 확정 보상으로 획득"
+        }
+      ],
+      "randomDropCards": [
+        {
+          "cardId": 2,
+          "number": "002",
+          "nameJa": "ホーリー・エルフ",
+          "nameKo": "홀리 엘프",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 16,
+          "number": "016",
+          "nameJa": "時の魔術師",
+          "nameKo": "시간의 마술사",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 22,
+          "number": "022",
+          "nameJa": "デーモンの召喚",
+          "nameKo": "데몬 소환",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 34,
+          "number": "034",
+          "nameJa": "闇・道化師のサギー",
+          "nameKo": "어둠의 어릿광대 사기",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 44,
+          "number": "044",
+          "nameJa": "ホーリー・ドール",
+          "nameKo": "홀리 돌",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 104,
+          "number": "104",
+          "nameJa": "黒魔族のカーテン",
+          "nameKo": "흑마족의 커튼",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 106,
+          "number": "106",
+          "nameJa": "風の精霊",
+          "nameKo": "바람의 정령",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 114,
+          "number": "114",
+          "nameJa": "ホワイト・シーフ",
+          "nameKo": "화이트 시프",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 115,
+          "number": "115",
+          "nameJa": "カオス・ウィザード",
+          "nameKo": "카오스 위저드",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 128,
+          "number": "128",
+          "nameJa": "ラムーン",
+          "nameKo": "라문",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 142,
+          "number": "142",
+          "nameJa": "炎を操る者",
+          "nameKo": "불꽃을 다루는 자",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 190,
+          "number": "190",
+          "nameJa": "レッド・エース",
+          "nameKo": "레드 에이스",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 213,
+          "number": "213",
+          "nameJa": "アクア・マドール",
+          "nameKo": "아쿠아 마도르",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 216,
+          "number": "216",
+          "nameJa": "ドリアード",
+          "nameKo": "드리아드",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 220,
+          "number": "220",
+          "nameJa": "仮面魔導師",
+          "nameKo": "가면마도사",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 253,
+          "number": "253",
+          "nameJa": "エンジェル・魔女",
+          "nameKo": "엔젤 위치",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 259,
+          "number": "259",
+          "nameJa": "古代魔導師",
+          "nameKo": "고대 마도사",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 268,
+          "number": "268",
+          "nameJa": "闇にしたがう者",
+          "nameKo": "어둠을 따르는 자",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 284,
+          "number": "284",
+          "nameJa": "陰陽師 タオ",
+          "nameKo": "음양사 타오",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 304,
+          "number": "304",
+          "nameJa": "デーモンの斧",
+          "nameKo": "데몬의 도끼",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 307,
+          "number": "307",
+          "nameJa": "エルフの光",
+          "nameKo": "엘프의 빛",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 308,
+          "number": "308",
+          "nameJa": "猛獣の歯",
+          "nameKo": "맹수의 이빨",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 310,
+          "number": "310",
+          "nameJa": "魔菌",
+          "nameKo": "마균",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 323,
+          "number": "323",
+          "nameJa": "秘術の書",
+          "nameKo": "비술의 서",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "시몬 무란에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        }
+      ],
+      "obtainableCardIds": [
+        2,
+        16,
+        22,
+        34,
+        42,
+        44,
+        104,
+        106,
+        114,
+        115,
+        128,
+        142,
+        145,
+        190,
+        213,
+        216,
+        220,
+        253,
+        259,
+        268,
+        284,
+        304,
+        307,
+        308,
+        310,
+        311,
+        323
+      ],
+      "totalObtainable": 27
+    },
+    {
+      "id": "j",
+      "nameKo": "페가수스 J. 크로포드",
+      "nameJa": "ペガサス・J・クロフォード",
+      "stage": 4,
+      "order": 1,
+      "maxTrackedWins": 100,
+      "rewardCards": [
+        {
+          "wins": 10,
+          "cardId": 284,
+          "number": "284",
+          "nameJa": "陰陽師 タオ",
+          "nameKo": "음양사 타오",
+          "labelKo": "페가수스 J. 크로포드에게 누적 10승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 20,
+          "cardId": 241,
+          "number": "241",
+          "nameJa": "闇の暗殺者",
+          "nameKo": "어둠의 암살자",
+          "labelKo": "페가수스 J. 크로포드에게 누적 20승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 30,
+          "cardId": 40,
+          "number": "040",
+          "nameJa": "壷魔人",
+          "nameKo": "항아리 마인",
+          "labelKo": "페가수스 J. 크로포드에게 누적 30승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 40,
+          "cardId": 287,
+          "number": "287",
+          "nameJa": "黒い影の鬼王",
+          "nameKo": "검은 그림자의 귀왕",
+          "labelKo": "페가수스 J. 크로포드에게 누적 40승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 50,
+          "cardId": 45,
+          "number": "045",
+          "nameJa": "エレキッズ",
+          "nameKo": "일렉키즈",
+          "labelKo": "페가수스 J. 크로포드에게 누적 50승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 60,
+          "cardId": 329,
+          "number": "329",
+          "nameJa": "ドラゴン族・封印の壷",
+          "nameKo": "드래곤족 봉인의 항아리",
+          "labelKo": "페가수스 J. 크로포드에게 누적 60승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 70,
+          "cardId": 291,
+          "number": "291",
+          "nameJa": "炎の魔神",
+          "nameKo": "화염의 마신",
+          "labelKo": "페가수스 J. 크로포드에게 누적 70승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 80,
+          "cardId": 149,
+          "number": "149",
+          "nameJa": "ランプの魔人",
+          "nameKo": "램프의 마인",
+          "labelKo": "페가수스 J. 크로포드에게 누적 80승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 90,
+          "cardId": 44,
+          "number": "044",
+          "nameJa": "ホーリー・ドール",
+          "nameKo": "홀리 돌",
+          "labelKo": "페가수스 J. 크로포드에게 누적 90승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 100,
+          "cardId": 315,
+          "number": "315",
+          "nameJa": "ドラゴンの秘宝",
+          "nameKo": "드래곤의 보물",
+          "labelKo": "페가수스 J. 크로포드에게 누적 100승하면 확정 보상으로 획득"
+        }
+      ],
+      "randomDropCards": [
+        {
+          "cardId": 40,
+          "number": "040",
+          "nameJa": "壷魔人",
+          "nameKo": "항아리 마인",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 44,
+          "number": "044",
+          "nameJa": "ホーリー・ドール",
+          "nameKo": "홀리 돌",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 45,
+          "number": "045",
+          "nameJa": "エレキッズ",
+          "nameKo": "일렉키즈",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 119,
+          "number": "119",
+          "nameJa": "地獄の裁判",
+          "nameKo": "지옥의 재판",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 127,
+          "number": "127",
+          "nameJa": "アサシン",
+          "nameKo": "어쌔신",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 149,
+          "number": "149",
+          "nameJa": "ランプの魔人",
+          "nameKo": "램프의 마인",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 150,
+          "number": "150",
+          "nameJa": "カクタス",
+          "nameKo": "캑터스",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 171,
+          "number": "171",
+          "nameJa": "大王目玉",
+          "nameKo": "대왕눈알",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 201,
+          "number": "201",
+          "nameJa": "キラーパンダ",
+          "nameKo": "킬러 판다",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 216,
+          "number": "216",
+          "nameJa": "ドリアード",
+          "nameKo": "드리아드",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 220,
+          "number": "220",
+          "nameJa": "仮面魔導師",
+          "nameKo": "가면마도사",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 223,
+          "number": "223",
+          "nameJa": "轟きの大海蛇",
+          "nameKo": "울부짖는 대형 바다뱀",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 225,
+          "number": "225",
+          "nameJa": "呪われし魔剣",
+          "nameKo": "저주받은 마검",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 233,
+          "number": "233",
+          "nameJa": "暗黒魔神 ナイトメア",
+          "nameKo": "암흑마신 나이트메어",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 234,
+          "number": "234",
+          "nameJa": "斬首の美女",
+          "nameKo": "참수의 미녀",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 249,
+          "number": "249",
+          "nameJa": "水の踊り子",
+          "nameKo": "물의 무희",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 263,
+          "number": "263",
+          "nameJa": "ウォー・アース",
+          "nameKo": "워 어스",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 264,
+          "number": "264",
+          "nameJa": "ウィング・エッグ・エルフ",
+          "nameKo": "윙 에그 엘프",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 272,
+          "number": "272",
+          "nameJa": "マブラス",
+          "nameKo": "마브라스",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 273,
+          "number": "273",
+          "nameJa": "悟りの老樹",
+          "nameKo": "깨달음의 고목",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 274,
+          "number": "274",
+          "nameJa": "緑樹の霊王",
+          "nameKo": "녹수의 영왕",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 280,
+          "number": "280",
+          "nameJa": "王座の守護者",
+          "nameKo": "왕좌의 수호자",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 281,
+          "number": "281",
+          "nameJa": "バーサーカー",
+          "nameKo": "버서커",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 284,
+          "number": "284",
+          "nameJa": "陰陽師 タオ",
+          "nameKo": "음양사 타오",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 286,
+          "number": "286",
+          "nameJa": "ゲート・キーパー",
+          "nameKo": "게이트 키퍼",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 287,
+          "number": "287",
+          "nameJa": "黒い影の鬼王",
+          "nameKo": "검은 그림자의 귀왕",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 291,
+          "number": "291",
+          "nameJa": "炎の魔神",
+          "nameKo": "화염의 마신",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 299,
+          "number": "299",
+          "nameJa": "音女",
+          "nameKo": "음녀",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 329,
+          "number": "329",
+          "nameJa": "ドラゴン族・封印の壷",
+          "nameKo": "드래곤족 봉인의 항아리",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "페가수스 J. 크로포드에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        }
+      ],
+      "obtainableCardIds": [
+        40,
+        44,
+        45,
+        119,
+        127,
+        149,
+        150,
+        171,
+        201,
+        216,
+        220,
+        223,
+        225,
+        233,
+        234,
+        241,
+        249,
+        263,
+        264,
+        272,
+        273,
+        274,
+        280,
+        281,
+        284,
+        286,
+        287,
+        291,
+        299,
+        315,
+        329
+      ],
+      "totalObtainable": 31
+    },
+    {
+      "id": "npc-5-1",
+      "nameKo": "어둠의 유우기",
+      "nameJa": "闇遊戯",
+      "stage": 5,
+      "order": 1,
+      "maxTrackedWins": 100,
+      "rewardCards": [
+        {
+          "wins": 10,
+          "cardId": 6,
+          "number": "006",
+          "nameJa": "グレムリン",
+          "nameKo": "그렘린",
+          "labelKo": "어둠의 유우기에게 누적 10승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 20,
+          "cardId": 7,
+          "number": "007",
+          "nameJa": "砦を守る翼竜",
+          "nameKo": "요새를 지키는 익룡",
+          "labelKo": "어둠의 유우기에게 누적 20승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 30,
+          "cardId": 41,
+          "number": "041",
+          "nameJa": "エルフの剣士",
+          "nameKo": "엘프 검사",
+          "labelKo": "어둠의 유우기에게 누적 30승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 40,
+          "cardId": 319,
+          "number": "319",
+          "nameJa": "魔性の月",
+          "nameKo": "마성의 달",
+          "labelKo": "어둠의 유우기에게 누적 40승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 50,
+          "cardId": 10,
+          "number": "010",
+          "nameJa": "暗黒の竜王",
+          "nameKo": "암흑의 드래곤왕",
+          "labelKo": "어둠의 유우기에게 누적 50승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 60,
+          "cardId": 348,
+          "number": "348",
+          "nameJa": "光の護封剣",
+          "nameKo": "빛의 봉인검",
+          "labelKo": "어둠의 유우기에게 누적 60승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 70,
+          "cardId": 31,
+          "number": "031",
+          "nameJa": "デビル・ドラゴン",
+          "nameKo": "데빌 드래곤",
+          "labelKo": "어둠의 유우기에게 누적 70승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 80,
+          "cardId": 60,
+          "number": "060",
+          "nameJa": "グレート・ホワイト",
+          "nameKo": "그레이트 화이트",
+          "labelKo": "어둠의 유우기에게 누적 80승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 90,
+          "cardId": 345,
+          "number": "345",
+          "nameJa": "火あぶりの刑",
+          "nameKo": "화형",
+          "labelKo": "어둠의 유우기에게 누적 90승하면 확정 보상으로 획득"
+        },
+        {
+          "wins": 100,
+          "cardId": 21,
+          "number": "021",
+          "nameJa": "封印されしエクゾディア",
+          "nameKo": "봉인된 엑조디아",
+          "labelKo": "어둠의 유우기에게 누적 100승하면 확정 보상으로 획득"
+        }
+      ],
+      "randomDropCards": [
+        {
+          "cardId": 2,
+          "number": "002",
+          "nameJa": "ホーリー・エルフ",
+          "nameKo": "홀리 엘프",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "어둠의 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 6,
+          "number": "006",
+          "nameJa": "グレムリン",
+          "nameKo": "그렘린",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "어둠의 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 7,
+          "number": "007",
+          "nameJa": "砦を守る翼竜",
+          "nameKo": "요새를 지키는 익룡",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "어둠의 유우기에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 10,
+          "number": "010",
+          "nameJa": "暗黒の竜王",
+          "nameKo": "암흑의 드래곤왕",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "어둠의 유우기에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 22,
+          "number": "022",
+          "nameJa": "デーモンの召喚",
+          "nameKo": "데몬 소환",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "어둠의 유우기에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 25,
+          "number": "025",
+          "nameJa": "インプ",
+          "nameKo": "임프",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "어둠의 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 27,
+          "number": "027",
+          "nameJa": "ルイーズ",
+          "nameKo": "루이즈",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "어둠의 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 30,
+          "number": "030",
+          "nameJa": "アンデッド・ウォーリアー",
+          "nameKo": "언데드 워리어",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "어둠의 유우기에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 31,
+          "number": "031",
+          "nameJa": "デビル・ドラゴン",
+          "nameKo": "데빌 드래곤",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "어둠의 유우기에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 35,
+          "number": "035",
+          "nameJa": "ブラック・マジシャン",
+          "nameKo": "블랙 매지션",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "어둠의 유우기에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 41,
+          "number": "041",
+          "nameJa": "エルフの剣士",
+          "nameKo": "엘프 검사",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "어둠의 유우기에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 46,
+          "number": "046",
+          "nameJa": "グリフォール",
+          "nameKo": "그리폴",
+          "rarityKo": "잘 나옴",
+          "rarity": "common",
+          "labelKo": "어둠의 유우기에게 승리하면 랜덤으로 획득 (잘 나옴)"
+        },
+        {
+          "cardId": 47,
+          "number": "047",
+          "nameJa": "サイガー",
+          "nameKo": "사이가",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "어둠의 유우기에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 48,
+          "number": "048",
+          "nameJa": "クリッター",
+          "nameKo": "크리터",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "어둠의 유우기에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 59,
+          "number": "059",
+          "nameJa": "マンモスの墓場",
+          "nameKo": "맘모스의 무덤",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "어둠의 유우기에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 60,
+          "number": "060",
+          "nameJa": "グレート・ホワイト",
+          "nameKo": "그레이트 화이트",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "어둠의 유우기에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 65,
+          "number": "065",
+          "nameJa": "シルバー・フォング",
+          "nameKo": "실버 팽",
+          "rarityKo": "매우 잘 안 나옴",
+          "rarity": "very_rare",
+          "labelKo": "어둠의 유우기에게 승리하면 랜덤으로 획득 (매우 잘 안 나옴)"
+        },
+        {
+          "cardId": 74,
+          "number": "074",
+          "nameJa": "岩石の巨兵",
+          "nameKo": "암석의 거병",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "어둠의 유우기에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 89,
+          "number": "089",
+          "nameJa": "カタパルト・タートル",
+          "nameKo": "캐터펄트 터틀",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "어둠의 유우기에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 319,
+          "number": "319",
+          "nameJa": "魔性の月",
+          "nameKo": "마성의 달",
+          "rarityKo": "매우 잘 나옴",
+          "rarity": "very_common",
+          "labelKo": "어둠의 유우기에게 승리하면 랜덤으로 획득 (매우 잘 나옴)"
+        },
+        {
+          "cardId": 345,
+          "number": "345",
+          "nameJa": "火あぶりの刑",
+          "nameKo": "화형",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "어둠의 유우기에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        },
+        {
+          "cardId": 348,
+          "number": "348",
+          "nameJa": "光の護封剣",
+          "nameKo": "빛의 봉인검",
+          "rarityKo": "잘 안 나옴",
+          "rarity": "rare",
+          "labelKo": "어둠의 유우기에게 승리하면 랜덤으로 획득 (잘 안 나옴)"
+        }
+      ],
+      "obtainableCardIds": [
+        2,
+        6,
+        7,
+        10,
+        21,
+        22,
+        25,
+        27,
+        30,
+        31,
+        35,
+        41,
+        46,
+        47,
+        48,
+        59,
+        60,
+        65,
+        74,
+        89,
+        319,
+        345,
+        348
+      ],
+      "totalObtainable": 23
+    }
+  ]
+}
