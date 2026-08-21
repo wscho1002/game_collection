@@ -1,4 +1,4 @@
-# Game Collection Archive — DM1 v0.3
+# Game Collection Archive — DM1 v0.4
 
 v0.2의 카드 도감 기능에 실제 100% 플레이 진행 관리 기능을 추가한 버전입니다.
 
@@ -52,3 +52,11 @@ Settings → Pages → Deploy from a branch → main / (root)
 - `data/games.json`
 - `data/dm1/cards.json`
 - `data/dm1/npcs.json`
+
+
+## v0.4 신규 기능 — NPC 카드 획득 ↔ 승수 자동 연동
+- NPC 상세 페이지에서 랜덤 드롭 카드 `＋` → 카드 보유 장수 +1, 해당 NPC 승수 +1
+- NPC 상세 페이지에서 `−` → 카드 보유 장수 -1, 해당 NPC 승수 -1
+- 10/20/.../100승 확정 보상 카드를 체크하면 현재 승수가 조건보다 낮을 경우 해당 최소 승수까지 자동 보정
+- 전체 카드 도감에서 장수만 수정할 때는 NPC 승수에 영향 없음
+- NPC 카드 상세창에서 장수를 수정해도 같은 자동 연동 규칙 적용

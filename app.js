@@ -218,6 +218,40 @@
     alert(`${nums.length}개 입력을 처리했다. 중복 번호도 장수에 반영된다.`);renderCards();document.getElementById("bulkBox")?.classList.add("open");
   }
 
+  function npcCardQtyChange(npcName, cardId, delta){
+    const card = cardById(cardId);
+    if(!card) return;
+
+    const before = qty(GAME_ID, cardId);
+    const after = Math.max(0, before + delta);
+
+    if(after === before) return;
+
+    setQty(GAME_ID, cardId, after);
+
+    const acqs = (card.acquisition || []).filter(a => a.opponentKo === npcName);
+    const hasRandomDrop = acqs.some(a => a.type === "random_drop");
+    const rewardWins = acqs
+      .filter(a => a.type === "victory_reward" && Number(a.wins) > 0)
+      .map(a => Number(a.wins))
+      .sort((a,b)=>a-b);
+
+    const currentWins = npcWins(GAME_ID, npcName);
+
+    if(delta > 0){
+      if(hasRandomDrop){
+        setNpcWins(GAME_ID, npcName, currentWins + 1);
+      } else if(rewardWins.length){
+        const threshold = rewardWins[rewardWins.length - 1];
+        setNpcWins(GAME_ID, npcName, Math.max(currentWins + 1, threshold));
+      } else {
+        setNpcWins(GAME_ID, npcName, currentWins + 1);
+      }
+    } else {
+      setNpcWins(GAME_ID, npcName, Math.max(0, currentWins - 1));
+    }
+  }
+
   function npcOwnedStats(npc){
     const owned=ownedIds(GAME_ID);
     const count=npc.obtainableCardIds.filter(id=>owned.has(id)).length;
@@ -266,6 +300,10 @@
       <div class="reward-ladder">${npc.rewardCards.map(r=>`<div class="reward-node ${w>=r.wins?"reached":""}">
        <div class="reward-win">${r.wins}승 ${w>=r.wins?"✓":""}</div><div class="reward-card">${esc(r.number)}<br><b>${esc(r.nameJa)}</b><br>(${esc(r.nameKo)})</div></div>`).join("")}</div>
       <div class="section-title"><h2>${esc(npc.nameKo)}에게서 얻는 카드</h2><small>랜덤 드롭 + 승수 보상 · ${st.count}/${st.total}</small></div>
+      <div class="obtain-item" style="margin-bottom:12px">
+        <div class="obtain-type">승수 자동 연동</div>
+        이 페이지에서 카드의 ＋를 누르면 ${esc(npc.nameKo)} 승수도 자동으로 올라간다. −는 방금 입력한 획득 기록을 되돌리는 용도로 승수도 1 내려간다. 확정 승수 보상 카드는 필요한 최소 승수까지 자동 보정된다.
+      </div>
       <div class="card-grid">${npcCards.map(c=>{
         const q=qty(GAME_ID,c.id);
         const acqs=(c.acquisition||[]).filter(a=>a.opponentKo===name);
@@ -280,10 +318,18 @@
     document.getElementById("backNpc").onclick=()=>{activeNpc=null;renderNpcIndex()};
     app.querySelectorAll("[data-win-add]").forEach(b=>b.onclick=()=>{setNpcWins(GAME_ID,name,w+Number(b.dataset.winAdd));renderNpcDetail(name)});
     document.getElementById("winSet").onclick=()=>{setNpcWins(GAME_ID,name,document.getElementById("winInput").value);renderNpcDetail(name)};
-    attachQtyButtons(()=>renderNpcDetail(name));
+    app.querySelectorAll("[data-qty-minus]").forEach(b=>b.onclick=()=>{
+      npcCardQtyChange(name, +b.dataset.qtyMinus, -1);
+      renderNpcDetail(name);
+    });
+    app.querySelectorAll("[data-qty-plus]").forEach(b=>b.onclick=()=>{
+      npcCardQtyChange(name, +b.dataset.qtyPlus, 1);
+      renderNpcDetail(name);
+    });
+    app.querySelectorAll("[data-detail]").forEach(b=>b.onclick=()=>openDetail(+b.dataset.detail, name));
   }
 
-  function openDetail(id){
+  function openDetail(id, npcContext=null){
     const card=cardById(id);if(!card)return;
     const acquisitions=(card.acquisition||[]).map(a=>{
       let extra="";
@@ -302,8 +348,16 @@
       ${card.effectKo?`<div class="obtain-item"><div class="obtain-type">효과</div>${esc(card.effectKo)}</div>`:""}
       <h3 style="margin:20px 0 6px">입수 방법</h3><div class="obtain-list">${acquisitions||`<div class="obtain-item">확인된 입수법 데이터 없음</div>`}</div></div></div>`;
     dialog.showModal();
-    document.getElementById("dlgMinus").onclick=()=>{setQty(GAME_ID,id,qty(GAME_ID,id)-1);document.getElementById("dlgQty").textContent=`${qty(GAME_ID,id)}장`;};
-    document.getElementById("dlgPlus").onclick=()=>{setQty(GAME_ID,id,qty(GAME_ID,id)+1);document.getElementById("dlgQty").textContent=`${qty(GAME_ID,id)}장`;};
+    document.getElementById("dlgMinus").onclick=()=>{
+      if(npcContext) npcCardQtyChange(npcContext,id,-1);
+      else setQty(GAME_ID,id,qty(GAME_ID,id)-1);
+      document.getElementById("dlgQty").textContent=`${qty(GAME_ID,id)}장`;
+    };
+    document.getElementById("dlgPlus").onclick=()=>{
+      if(npcContext) npcCardQtyChange(npcContext,id,1);
+      else setQty(GAME_ID,id,qty(GAME_ID,id)+1);
+      document.getElementById("dlgQty").textContent=`${qty(GAME_ID,id)}장`;
+    };
   }
 
   function exportBackup(){
